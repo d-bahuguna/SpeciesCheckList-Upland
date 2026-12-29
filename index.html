@@ -1,0 +1,2822 @@
+<!DOCTYPE html>
+
+<html data-theme="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<link href="./manifest.json" rel="manifest"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="black-translucent" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="SpeciesCheck" name="apple-mobile-web-app-title"/>
+<meta content="#2e6b22" name="theme-color"/>
+<link href="./icon-192.jpg" rel="apple-touch-icon"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Species Checklist for Field Use — Upland Version</title>
+<link rel="stylesheet" href="./styles.css"/>
+<script src="./wi-counties.js" defer></script>
+<script src="./app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header" role="banner">
+<div class="header-brand">
+<svg aria-hidden="true" fill="none" height="36" viewbox="0 0 36 36" width="36"><circle cx="18" cy="18" r="17" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"></circle><path d="M18 28 C18 28 10 22 10 15 C10 10.5 13.5 7 18 7 C22.5 7 26 10.5 26 15 C26 22 18 28 18 28Z" fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.7)" stroke-width="1.2"></path><path d="M18 28 L18 16" stroke="rgba(255,255,255,0.6)" stroke-linecap="round" stroke-width="1.5"></path><path d="M18 21 L14 18" stroke="rgba(255,255,255,0.5)" stroke-linecap="round" stroke-width="1.2"></path><path d="M18 18 L22 16" stroke="rgba(255,255,255,0.5)" stroke-linecap="round" stroke-width="1.2"></path></svg>
+<div>
+<h1 class="header-title">Species Checklist for Field Use</h1>
+<div class="header-subtitle">Field Survey Form | Common &amp; Scientific Names | Upland Version</div>
+</div>
+</div>
+<button aria-label="Switch to dark mode" class="theme-toggle" data-theme-toggle="">
+<svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="20"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+</button>
+</header>
+<main id="main-content" role="main">
+<nav id="mobile-jump" aria-label="Jump to section">
+<a href="#site-info-heading">Site</a>
+<a href="#sec-herbs">Herbs</a>
+<a href="#sec-shrubs">Shrubs</a>
+<a href="#sec-trees">Trees</a>
+<a href="#ht-panel">Identify</a>
+</nav>
+<section aria-labelledby="site-info-heading" class="site-info-card">
+<h2 id="site-info-heading">Field Site Identification</h2>
+<div class="form-grid">
+<div class="field-group field-group-full">
+<label for="county">County (Wisconsin)</label>
+<select id="county" name="county">
+<option value="">— Select County —</option>
+<option value="Adams">Adams</option>
+<option value="Ashland">Ashland</option>
+<option value="Barron">Barron</option>
+<option value="Bayfield">Bayfield</option>
+<option value="Brown">Brown</option>
+<option value="Buffalo">Buffalo</option>
+<option value="Burnett">Burnett</option>
+<option value="Calumet">Calumet</option>
+<option value="Chippewa">Chippewa</option>
+<option value="Clark">Clark</option>
+<option value="Columbia">Columbia</option>
+<option value="Crawford">Crawford</option>
+<option value="Dane">Dane</option>
+<option value="Dodge">Dodge</option>
+<option value="Door">Door</option>
+<option value="Douglas">Douglas</option>
+<option value="Dunn">Dunn</option>
+<option value="Eau Claire">Eau Claire</option>
+<option value="Florence">Florence</option>
+<option value="Fond du Lac">Fond du Lac</option>
+<option value="Forest">Forest</option>
+<option value="Grant">Grant</option>
+<option value="Green">Green</option>
+<option value="Green Lake">Green Lake</option>
+<option value="Iowa">Iowa</option>
+<option value="Iron">Iron</option>
+<option value="Jackson">Jackson</option>
+<option value="Jefferson">Jefferson</option>
+<option value="Juneau">Juneau</option>
+<option value="Kenosha">Kenosha</option>
+<option value="Kewaunee">Kewaunee</option>
+<option value="La Crosse">La Crosse</option>
+<option value="Lafayette">Lafayette</option>
+<option value="Langlade">Langlade</option>
+<option value="Lincoln">Lincoln</option>
+<option value="Manitowoc">Manitowoc</option>
+<option value="Marathon">Marathon</option>
+<option value="Marinette">Marinette</option>
+<option value="Marquette">Marquette</option>
+<option value="Menominee">Menominee</option>
+<option value="Milwaukee">Milwaukee</option>
+<option value="Monroe">Monroe</option>
+<option value="Oconto">Oconto</option>
+<option value="Oneida">Oneida</option>
+<option value="Outagamie">Outagamie</option>
+<option value="Ozaukee">Ozaukee</option>
+<option value="Pepin">Pepin</option>
+<option value="Pierce">Pierce</option>
+<option value="Polk">Polk</option>
+<option value="Portage">Portage</option>
+<option value="Price">Price</option>
+<option value="Racine">Racine</option>
+<option value="Richland">Richland</option>
+<option value="Rock">Rock</option>
+<option value="Rusk">Rusk</option>
+<option value="Sauk">Sauk</option>
+<option value="Sawyer">Sawyer</option>
+<option value="Shawano">Shawano</option>
+<option value="Sheboygan">Sheboygan</option>
+<option value="St. Croix">St. Croix</option>
+<option value="Taylor">Taylor</option>
+<option value="Trempealeau">Trempealeau</option>
+<option value="Vernon">Vernon</option>
+<option value="Vilas">Vilas</option>
+<option value="Walworth">Walworth</option>
+<option value="Washburn">Washburn</option>
+<option value="Washington">Washington</option>
+<option value="Waukesha">Waukesha</option>
+<option value="Waupaca">Waupaca</option>
+<option value="Waushara">Waushara</option>
+<option value="Winnebago">Winnebago</option>
+<option value="Wood">Wood</option>
+</select>
+<span aria-live="polite" class="county-note" id="county-note"></span>
+</div>
+<div class="field-group">
+<label for="region">Region</label>
+<select id="region" name="region">
+<option value="">— Select Region —</option>
+<option value="northern">Northern Wisconsin</option>
+<option value="central-southern">Central &amp; Southern Wisconsin</option>
+<option value="both">Both</option>
+</select>
+</div>
+<div class="field-group">
+<label for="region-number">Region Number</label>
+<select id="region-number" name="region-number">
+<option value="">— Select Region Number —</option>
+<option value="1">Region 1</option>
+<option value="2">Region 2</option>
+<option value="3">Region 3</option>
+<option value="4">Region 4</option>
+<option value="5">Region 5</option>
+<option value="6">Region 6</option>
+<option value="7">Region 7</option>
+<option value="8">Region 8</option>
+<option value="9">Region 9</option>
+<option value="10">Region 10</option>
+<option value="11">Region 11</option>
+</select>
+</div>
+<div class="field-group">
+<label for="stand-id">Stand ID</label>
+<input autocomplete="off" id="stand-id" name="stand-id" placeholder="e.g. WisFIRs Stand ID" type="text"/>
+</div>
+<div class="field-group">
+<label for="survey-date">Date</label>
+<input id="survey-date" name="date" type="date"/>
+</div>
+<div class="field-group">
+<label for="cover-type">Cover Type</label>
+<input autocomplete="off" id="cover-type" name="cover-type" placeholder="e.g. Northern Hardwood, Central Hardwood…" type="text"/>
+</div>
+<div class="field-group">
+<label for="habitat-type">Habitat Type</label>
+<input autocomplete="off" id="habitat-type" name="habitat-type" placeholder="e.g. ATD, AOCa, PArV…" type="text"/>
+</div>
+<div class="field-group">
+<label for="collected-by">Collected By</label>
+<input autocomplete="name" id="collected-by" name="collected-by" placeholder="Observer name(s)" type="text"/>
+</div>
+<div class="field-group field-group-full">
+<label for="location">GPS Location</label>
+<div class="gps-row">
+<input autocomplete="off" id="location" name="location" class="gps-input" placeholder="Tap 📍 to get coordinates or enter manually" type="text"/>
+<button aria-label="Get GPS coordinates" id="btn-gps" class="btn-gps" type="button">
+              📍 Get Location
+            </button>
+</div>
+<span aria-live="polite" id="gps-status" class="gps-status"></span>
+</div>
+<div class="field-group field-group-full" id="site-notes-group">
+<label for="site-notes">Stand Notes / Site Observations</label>
+<textarea id="site-notes" name="site-notes" rows="2" placeholder="Soil texture, drainage, aspect, browse pressure, invasive patches, or regeneration notes…"></textarea>
+</div>
+</div>
+</section>
+<div aria-label="Coverage class reference" class="legend-card" role="note">
+<h3>Coverage Class Reference</h3>
+<div class="legend-grid">
+<div class="legend-item"><span class="legend-badge">1</span><span>Present / trace — &lt;1%</span></div>
+<div class="legend-item"><span class="legend-badge">2</span><span>Common — 1–5%</span></div>
+<div class="legend-item"><span class="legend-badge">3</span><span>Well represented — 5–25%</span></div>
+<div class="legend-item"><span class="legend-badge">4</span><span>Abundant — &gt;25%</span></div>
+</div>
+</div>
+<div aria-label="Selection summary" aria-live="polite" class="status-bar">
+<div class="status-item"><span class="status-num" id="count-total">0</span><span class="status-label">species checked</span></div>
+<div class="status-item"><span class="status-num" id="count-herbs">0</span><span class="status-label">herbs &amp; dwarf shrubs</span></div>
+<div class="status-item"><span class="status-num" id="count-shrubs">0</span><span class="status-label">shrubs</span></div>
+<div class="status-item"><span class="status-num" id="count-trees">0</span><span class="status-label">trees</span></div>
+</div>
+<div class="filter-bar" role="search">
+<div class="search-wrap">
+<svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="16"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg>
+<input aria-label="Search species" id="species-search" placeholder="Search common or scientific name…" type="search"/>
+</div>
+<button aria-pressed="true" class="filter-btn active" data-filter="all">All</button>
+<button aria-pressed="false" class="filter-btn" data-filter="checked">Checked only</button>
+<button aria-pressed="false" class="filter-btn" data-filter="unchecked">Unchecked only</button>
+<span id="filter-status" class="sr-only" aria-live="polite"></span>
+</div>
+<div id="accordion-toolbar"><button class="acc-toggle-btn" id="acc-expand-all" type="button">▾ Expand all</button><button class="acc-toggle-btn" id="acc-collapse-all" type="button">▸ Collapse all</button></div><details class="section-accordion" open>
+<summary class="section-heading herbs">
+
+<svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="22"><path d="M12 22V12"></path><path d="M17 7c0 2.761-2.239 5-5 5S7 9.761 7 7s2.239-5 5-5 5 2.239 5 5z"></path><path d="M7 12c-2.5 1-4 3.5-4 6h18c0-2.5-1.5-5-4-6"></path></svg>
+<h2 id="sec-herbs">Herbs &amp; Dwarf Shrubs</h2>
+<span class="section-count">94 species</span>
+
+<span class="accordion-chevron" aria-hidden="true">▾</span>
+</summary>
+
+<div class="species-table-wrap">
+<div class="mobile-sort" role="group" aria-label="Sort herbs">
+<span class="mobile-sort-label">Sort by</span>
+<button type="button" class="mobile-sort-btn" data-table="table-herbs" data-col="common" aria-pressed="false">Common</button>
+<button type="button" class="mobile-sort-btn" data-table="table-herbs" data-col="scientific" aria-pressed="false">Scientific</button>
+</div>
+<table aria-label="Herbs and Dwarf Shrubs" class="species-table" id="table-herbs">
+<thead>
+<tr>
+<th class="th-check" scope="col">Present</th>
+<th aria-sort="none" class="sortable" data-col="common" data-table="table-herbs" scope="col"><button type="button" class="th-sort-btn">Common Name<i aria-hidden="true" class="sort-icon"></i></button></th>
+<th aria-sort="none" class="sortable" data-col="scientific" data-table="table-herbs" scope="col"><button type="button" class="th-sort-btn">Scientific Name<i aria-hidden="true" class="sort-icon"></i></button></th>
+<th class="th-cov" scope="col">Coverage Class</th>
+</tr>
+</thead>
+<tbody>
+<tr data-common="yarrow" data-scientific="achillea millefolium">
+<td class="cb-cell">
+<input aria-label="Yarrow — Achillea millefolium" id="sp-achillea-millefolium" name="species" type="checkbox" value="Achillea millefolium"/>
+</td>
+<td class="col-common"><label for="sp-achillea-millefolium">Yarrow</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Achillea millefolium</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Yarrow" id="cv-achillea-millefolium" name="coverage-achillea-millefolium">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="red baneberry" data-scientific="actaea rubra">
+<td class="cb-cell">
+<input aria-label="Red Baneberry — Actaea rubra [Actaea sp.; Actaea pachypoda]" id="sp-actaea-rubra" name="species" type="checkbox" value="Actaea rubra"/>
+</td>
+<td class="col-common"><label for="sp-actaea-rubra">Red Baneberry</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Actaea rubra</em> [<em>Actaea sp.</em>; <em>Actaea pachypoda</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Red Baneberry" id="cv-actaea-rubra" name="coverage-actaea-rubra">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="maidenhair fern" data-scientific="adiantum pedatum">
+<td class="cb-cell">
+<input aria-label="Maidenhair Fern — Adiantum pedatum" id="sp-adiantum-pedatum" name="species" type="checkbox" value="Adiantum pedatum"/>
+</td>
+<td class="col-common"><label for="sp-adiantum-pedatum">Maidenhair Fern</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Adiantum pedatum</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Maidenhair Fern" id="cv-adiantum-pedatum" name="coverage-adiantum-pedatum">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="agrimony" data-scientific="agrimonia gryposepala">
+<td class="cb-cell">
+<input aria-label="Agrimony — Agrimonia gryposepala" id="sp-agrimonia-gryposepala" name="species" type="checkbox" value="Agrimonia gryposepala"/>
+</td>
+<td class="col-common"><label for="sp-agrimonia-gryposepala">Agrimony</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Agrimonia gryposepala</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Agrimony" id="cv-agrimonia-gryposepala" name="coverage-agrimonia-gryposepala">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="wild leek" data-scientific="allium tricoccum">
+<td class="cb-cell">
+<input aria-label="Wild Leek — Allium tricoccum [Allium burdickii]" id="sp-allium-tricoccum" name="species" type="checkbox" value="Allium tricoccum"/>
+</td>
+<td class="col-common"><label for="sp-allium-tricoccum">Wild Leek</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Allium tricoccum</em> [<em>Allium burdickii</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Wild Leek" id="cv-allium-tricoccum" name="coverage-allium-tricoccum">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="lead plant" data-scientific="amorpha canescens">
+<td class="cb-cell">
+<input aria-label="Lead Plant — Amorpha canescens" id="sp-amorpha-canescens" name="species" type="checkbox" value="Amorpha canescens"/>
+</td>
+<td class="col-common"><label for="sp-amorpha-canescens">Lead Plant</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Amorpha canescens</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Lead Plant" id="cv-amorpha-canescens" name="coverage-amorpha-canescens">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="hog peanut" data-scientific="amphicarpa bracteata">
+<td class="cb-cell">
+<input aria-label="Hog Peanut — Amphicarpa bracteata" id="sp-amphicarpa-bracteata" name="species" type="checkbox" value="Amphicarpa bracteata"/>
+</td>
+<td class="col-common"><label for="sp-amphicarpa-bracteata">Hog Peanut</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Amphicarpa bracteata</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Hog Peanut" id="cv-amphicarpa-bracteata" name="coverage-amphicarpa-bracteata">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="wood anemone" data-scientific="anemone quinquefolia">
+<td class="cb-cell">
+<input aria-label="Wood Anemone — Anemone quinquefolia" id="sp-anemone-quinquefolia" name="species" type="checkbox" value="Anemone quinquefolia"/>
+</td>
+<td class="col-common"><label for="sp-anemone-quinquefolia">Wood Anemone</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Anemone quinquefolia</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Wood Anemone" id="cv-anemone-quinquefolia" name="coverage-anemone-quinquefolia">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="field pussytoes" data-scientific="antennaria neglecta">
+<td class="cb-cell">
+<input aria-label="Field Pussytoes — Antennaria neglecta" id="sp-antennaria-neglecta" name="species" type="checkbox" value="Antennaria neglecta"/>
+</td>
+<td class="col-common"><label for="sp-antennaria-neglecta">Field Pussytoes</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Antennaria neglecta</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Field Pussytoes" id="cv-antennaria-neglecta" name="coverage-antennaria-neglecta">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="spreading dogbane" data-scientific="apocynum androsaemifolium">
+<td class="cb-cell">
+<input aria-label="Spreading Dogbane — Apocynum androsaemifolium" id="sp-apocynum-androsaemifolium" name="species" type="checkbox" value="Apocynum androsaemifolium"/>
+</td>
+<td class="col-common"><label for="sp-apocynum-androsaemifolium">Spreading Dogbane</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Apocynum androsaemifolium</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Spreading Dogbane" id="cv-apocynum-androsaemifolium" name="coverage-apocynum-androsaemifolium">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="wild columbine" data-scientific="aquilegia canadensis">
+<td class="cb-cell">
+<input aria-label="Wild Columbine — Aquilegia canadensis" id="sp-aquilegia-canadensis" name="species" type="checkbox" value="Aquilegia canadensis"/>
+</td>
+<td class="col-common"><label for="sp-aquilegia-canadensis">Wild Columbine</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Aquilegia canadensis</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Wild Columbine" id="cv-aquilegia-canadensis" name="coverage-aquilegia-canadensis">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="wild sarsaparilla" data-scientific="aralia nudicaulis">
+<td class="cb-cell">
+<input aria-label="Wild Sarsaparilla — Aralia nudicaulis" id="sp-aralia-nudicaulis" name="species" type="checkbox" value="Aralia nudicaulis"/>
+</td>
+<td class="col-common"><label for="sp-aralia-nudicaulis">Wild Sarsaparilla</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Aralia nudicaulis</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Wild Sarsaparilla" id="cv-aralia-nudicaulis" name="coverage-aralia-nudicaulis">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="spikenard" data-scientific="aralia racemosa">
+<td class="cb-cell">
+<input aria-label="Spikenard — Aralia racemosa" id="sp-aralia-racemosa" name="species" type="checkbox" value="Aralia racemosa"/>
+</td>
+<td class="col-common"><label for="sp-aralia-racemosa">Spikenard</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Aralia racemosa</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Spikenard" id="cv-aralia-racemosa" name="coverage-aralia-racemosa">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="bearberry" data-scientific="arctostaphylos uva-ursi">
+<td class="cb-cell">
+<input aria-label="Bearberry — Arctostaphylos uva-ursi" id="sp-arctostaphylos-uva-ursi" name="species" type="checkbox" value="Arctostaphylos uva-ursi"/>
+</td>
+<td class="col-common"><label for="sp-arctostaphylos-uva-ursi">Bearberry</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Arctostaphylos uva-ursi</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Bearberry" id="cv-arctostaphylos-uva-ursi" name="coverage-arctostaphylos-uva-ursi">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="jack-in-the-pulpit" data-scientific="arisaema atrorubens">
+<td class="cb-cell">
+<input aria-label="Jack-in-the-pulpit — Arisaema atrorubens [Arisaema triphyllum]" id="sp-arisaema-atrorubens" name="species" type="checkbox" value="Arisaema atrorubens"/>
+</td>
+<td class="col-common"><label for="sp-arisaema-atrorubens">Jack-in-the-pulpit</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Arisaema atrorubens</em> [<em>Arisaema triphyllum</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Jack-in-the-pulpit" id="cv-arisaema-atrorubens" name="coverage-arisaema-atrorubens">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="wild ginger" data-scientific="asarum canadense">
+<td class="cb-cell">
+<input aria-label="Wild Ginger — Asarum canadense" id="sp-asarum-canadense" name="species" type="checkbox" value="Asarum canadense"/>
+</td>
+<td class="col-common"><label for="sp-asarum-canadense">Wild Ginger</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Asarum canadense</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Wild Ginger" id="cv-asarum-canadense" name="coverage-asarum-canadense">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="large-leaved aster" data-scientific="aster macrophyllus">
+<td class="cb-cell">
+<input aria-label="Large-leaved Aster — Aster macrophyllus [Eurybia macrophylla]" id="sp-aster-macrophyllus" name="species" type="checkbox" value="Aster macrophyllus"/>
+</td>
+<td class="col-common"><label for="sp-aster-macrophyllus">Large-leaved Aster</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Aster macrophyllus</em> [<em>Eurybia macrophylla</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Large-leaved Aster" id="cv-aster-macrophyllus" name="coverage-aster-macrophyllus">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="lady fern" data-scientific="athyrium filix-femina">
+<td class="cb-cell">
+<input aria-label="Lady Fern — Athyrium filix-femina" id="sp-athyrium-filix-femina" name="species" type="checkbox" value="Athyrium filix-femina"/>
+</td>
+<td class="col-common"><label for="sp-athyrium-filix-femina">Lady Fern</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Athyrium filix-femina</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Lady Fern" id="cv-athyrium-filix-femina" name="coverage-athyrium-filix-femina">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="rattlesnake fern" data-scientific="botrychium virginianum">
+<td class="cb-cell">
+<input aria-label="Rattlesnake Fern — Botrychium virginianum [Botrypus virginianus]" id="sp-botrychium-virginianum" name="species" type="checkbox" value="Botrychium virginianum"/>
+</td>
+<td class="col-common"><label for="sp-botrychium-virginianum">Rattlesnake Fern</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Botrychium virginianum</em> [<em>Botrypus virginianus</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Rattlesnake Fern" id="cv-botrychium-virginianum" name="coverage-botrychium-virginianum">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="harebell" data-scientific="campanula rotundifolia">
+<td class="cb-cell">
+<input aria-label="Harebell — Campanula rotundifolia [Campanula intercedens]" id="sp-campanula-rotundifolia" name="species" type="checkbox" value="Campanula rotundifolia"/>
+</td>
+<td class="col-common"><label for="sp-campanula-rotundifolia">Harebell</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Campanula rotundifolia</em> [<em>Campanula intercedens</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Harebell" id="cv-campanula-rotundifolia" name="coverage-campanula-rotundifolia">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="blue cohosh" data-scientific="caulophyllum thalictroides">
+<td class="cb-cell">
+<input aria-label="Blue Cohosh — Caulophyllum thalictroides" id="sp-caulophyllum-thalictroides" name="species" type="checkbox" value="Caulophyllum thalictroides"/>
+</td>
+<td class="col-common"><label for="sp-caulophyllum-thalictroides">Blue Cohosh</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Caulophyllum thalictroides</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Blue Cohosh" id="cv-caulophyllum-thalictroides" name="coverage-caulophyllum-thalictroides">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="pipsissewa" data-scientific="chimaphila umbellata">
+<td class="cb-cell">
+<input aria-label="Pipsissewa — Chimaphila umbellata" id="sp-chimaphila-umbellata" name="species" type="checkbox" value="Chimaphila umbellata"/>
+</td>
+<td class="col-common"><label for="sp-chimaphila-umbellata">Pipsissewa</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Chimaphila umbellata</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Pipsissewa" id="cv-chimaphila-umbellata" name="coverage-chimaphila-umbellata">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="dwarf enchanter's nightshade" data-scientific="circaea alpina">
+<td class="cb-cell">
+<input aria-label="Dwarf Enchanter's Nightshade — Circaea alpina" id="sp-circaea-alpina" name="species" type="checkbox" value="Circaea alpina"/>
+</td>
+<td class="col-common"><label for="sp-circaea-alpina">Dwarf Enchanter's Nightshade</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Circaea alpina</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Dwarf Enchanter's Nightshade" id="cv-circaea-alpina" name="coverage-circaea-alpina">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="enchanter's nightshade" data-scientific="circaea quadrisulcata">
+<td class="cb-cell">
+<input aria-label="Enchanter's Nightshade — Circaea quadrisulcata [Circaea canadensis]" id="sp-circaea-quadrisulcata" name="species" type="checkbox" value="Circaea quadrisulcata"/>
+</td>
+<td class="col-common"><label for="sp-circaea-quadrisulcata">Enchanter's Nightshade</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Circaea quadrisulcata</em> [<em>Circaea canadensis</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Enchanter's Nightshade" id="cv-circaea-quadrisulcata" name="coverage-circaea-quadrisulcata">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="reindeer moss" data-scientific="cladina rangiferina/ mitis">
+<td class="cb-cell">
+<input aria-label="Reindeer Moss — Cladina rangiferina/ mitis [Cladonia rangiferina]" id="sp-cladina-rangiferina--mitis" name="species" type="checkbox" value="Cladina rangiferina/ mitis"/>
+</td>
+<td class="col-common"><label for="sp-cladina-rangiferina--mitis">Reindeer Moss</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Cladina rangiferina/ mitis</em> [<em>Cladonia rangiferina</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Reindeer Moss" id="cv-cladina-rangiferina--mitis" name="coverage-cladina-rangiferina--mitis">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="yellow beadlilly" data-scientific="clintonia borealis">
+<td class="cb-cell">
+<input aria-label="Yellow Beadlilly — Clintonia borealis" id="sp-clintonia-borealis" name="species" type="checkbox" value="Clintonia borealis"/>
+</td>
+<td class="col-common"><label for="sp-clintonia-borealis">Yellow Beadlilly</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Clintonia borealis</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Yellow Beadlilly" id="cv-clintonia-borealis" name="coverage-clintonia-borealis">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="goldthread" data-scientific="coptis groenlandica">
+<td class="cb-cell">
+<input aria-label="Goldthread — Coptis groenlandica [Coptis trifolia]" id="sp-coptis-groenlandica" name="species" type="checkbox" value="Coptis groenlandica"/>
+</td>
+<td class="col-common"><label for="sp-coptis-groenlandica">Goldthread</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Coptis groenlandica</em> [<em>Coptis trifolia</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Goldthread" id="cv-coptis-groenlandica" name="coverage-coptis-groenlandica">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="bunchberry" data-scientific="cornus canadensis">
+<td class="cb-cell">
+<input aria-label="Bunchberry — Cornus canadensis" id="sp-cornus-canadensis" name="species" type="checkbox" value="Cornus canadensis"/>
+</td>
+<td class="col-common"><label for="sp-cornus-canadensis">Bunchberry</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Cornus canadensis</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Bunchberry" id="cv-cornus-canadensis" name="coverage-cornus-canadensis">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="honewort" data-scientific="cryptotaenia canadensis">
+<td class="cb-cell">
+<input aria-label="Honewort — Cryptotaenia canadensis" id="sp-cryptotaenia-canadensis" name="species" type="checkbox" value="Cryptotaenia canadensis"/>
+</td>
+<td class="col-common"><label for="sp-cryptotaenia-canadensis">Honewort</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Cryptotaenia canadensis</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Honewort" id="cv-cryptotaenia-canadensis" name="coverage-cryptotaenia-canadensis">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="pointed-leaved tick trefoil" data-scientific="desmodium glutinosum">
+<td class="cb-cell">
+<input aria-label="Pointed-leaved Tick Trefoil — Desmodium glutinosum [Hylodesmum glutinosum]" id="sp-desmodium-glutinosum" name="species" type="checkbox" value="Desmodium glutinosum"/>
+</td>
+<td class="col-common"><label for="sp-desmodium-glutinosum">Pointed-leaved Tick Trefoil</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Desmodium glutinosum</em> [<em>Hylodesmum glutinosum</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Pointed-leaved Tick Trefoil" id="cv-desmodium-glutinosum" name="coverage-desmodium-glutinosum">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="naked-flowered tick trefoil" data-scientific="desmodium nudiflorum">
+<td class="cb-cell">
+<input aria-label="Naked-flowered Tick Trefoil — Desmodium nudiflorum [Hylodesmum nudiflorum]" id="sp-desmodium-nudiflorum" name="species" type="checkbox" value="Desmodium nudiflorum"/>
+</td>
+<td class="col-common"><label for="sp-desmodium-nudiflorum">Naked-flowered Tick Trefoil</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Desmodium nudiflorum</em> [<em>Hylodesmum nudiflorum</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Naked-flowered Tick Trefoil" id="cv-desmodium-nudiflorum" name="coverage-desmodium-nudiflorum">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="wild yam" data-scientific="dioscorea villosa">
+<td class="cb-cell">
+<input aria-label="Wild Yam — Dioscorea villosa" id="sp-dioscorea-villosa" name="species" type="checkbox" value="Dioscorea villosa"/>
+</td>
+<td class="col-common"><label for="sp-dioscorea-villosa">Wild Yam</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Dioscorea villosa</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Wild Yam" id="cv-dioscorea-villosa" name="coverage-dioscorea-villosa">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="oak fern" data-scientific="dryopteris disjuncta">
+<td class="cb-cell">
+<input aria-label="Oak Fern — Dryopteris disjuncta [Gymnocarpium dryopteris]" id="sp-dryopteris-disjuncta" name="species" type="checkbox" value="Dryopteris disjuncta"/>
+</td>
+<td class="col-common"><label for="sp-dryopteris-disjuncta">Oak Fern</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Dryopteris disjuncta</em> [<em>Gymnocarpium dryopteris</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Oak Fern" id="cv-dryopteris-disjuncta" name="coverage-dryopteris-disjuncta">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="long beech fern" data-scientific="dryopteris phegopteris">
+<td class="cb-cell">
+<input aria-label="Long Beech Fern — Dryopteris phegopteris [Phegopteris connectilis]" id="sp-dryopteris-phegopteris" name="species" type="checkbox" value="Dryopteris phegopteris"/>
+</td>
+<td class="col-common"><label for="sp-dryopteris-phegopteris">Long Beech Fern</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Dryopteris phegopteris</em> [<em>Phegopteris connectilis</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Long Beech Fern" id="cv-dryopteris-phegopteris" name="coverage-dryopteris-phegopteris">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="spinulose shield fern" data-scientific="dryopteris spinulosa">
+<td class="cb-cell">
+<input aria-label="Spinulose Shield Fern — Dryopteris spinulosa [Dryopteris sp.; Dryopteris carthusiana; Dryopteris intermedia]" id="sp-dryopteris-spinulosa" name="species" type="checkbox" value="Dryopteris spinulosa"/>
+</td>
+<td class="col-common"><label for="sp-dryopteris-spinulosa">Spinulose Shield Fern</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Dryopteris spinulosa</em> [<em>Dryopteris sp.</em>; <em>Dryopteris carthusiana</em>; <em>Dryopteris intermedia</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Spinulose Shield Fern" id="cv-dryopteris-spinulosa" name="coverage-dryopteris-spinulosa">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="beechdrops" data-scientific="epifagus virginiana">
+<td class="cb-cell">
+<input aria-label="Beechdrops — Epifagus virginiana" id="sp-epifagus-virginiana" name="species" type="checkbox" value="Epifagus virginiana"/>
+</td>
+<td class="col-common"><label for="sp-epifagus-virginiana">Beechdrops</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Epifagus virginiana</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Beechdrops" id="cv-epifagus-virginiana" name="coverage-epifagus-virginiana">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="trailing arbutus" data-scientific="epigaea repens">
+<td class="cb-cell">
+<input aria-label="Trailing Arbutus — Epigaea repens" id="sp-epigaea-repens" name="species" type="checkbox" value="Epigaea repens"/>
+</td>
+<td class="col-common"><label for="sp-epigaea-repens">Trailing Arbutus</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Epigaea repens</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Trailing Arbutus" id="cv-epigaea-repens" name="coverage-epigaea-repens">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="horsetails" data-scientific="equisetum spp.">
+<td class="cb-cell">
+<input aria-label="Horsetails — Equisetum spp." id="sp-equisetum-spp" name="species" type="checkbox" value="Equisetum spp."/>
+</td>
+<td class="col-common"><label for="sp-equisetum-spp">Horsetails</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Equisetum spp.</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Horsetails" id="cv-equisetum-spp" name="coverage-equisetum-spp">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="flowering spurge" data-scientific="euphorbia corollata">
+<td class="cb-cell">
+<input aria-label="Flowering Spurge — Euphorbia corollata" id="sp-euphorbia-corollata" name="species" type="checkbox" value="Euphorbia corollata"/>
+</td>
+<td class="col-common"><label for="sp-euphorbia-corollata">Flowering Spurge</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Euphorbia corollata</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Flowering Spurge" id="cv-euphorbia-corollata" name="coverage-euphorbia-corollata">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="wild strawberry" data-scientific="fragaria virginiana">
+<td class="cb-cell">
+<input aria-label="Wild Strawberry — Fragaria virginiana" id="sp-fragaria-virginiana" name="species" type="checkbox" value="Fragaria virginiana"/>
+</td>
+<td class="col-common"><label for="sp-fragaria-virginiana">Wild Strawberry</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Fragaria virginiana</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Wild Strawberry" id="cv-fragaria-virginiana" name="coverage-fragaria-virginiana">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="northern bedstraw" data-scientific="galium boreale">
+<td class="cb-cell">
+<input aria-label="Northern Bedstraw — Galium boreale" id="sp-galium-boreale" name="species" type="checkbox" value="Galium boreale"/>
+</td>
+<td class="col-common"><label for="sp-galium-boreale">Northern Bedstraw</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Galium boreale</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Northern Bedstraw" id="cv-galium-boreale" name="coverage-galium-boreale">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="bedstraw" data-scientific="galium spp.">
+<td class="cb-cell">
+<input aria-label="Bedstraw — Galium spp." id="sp-galium-spp" name="species" type="checkbox" value="Galium spp."/>
+</td>
+<td class="col-common"><label for="sp-galium-spp">Bedstraw</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Galium spp.</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Bedstraw" id="cv-galium-spp" name="coverage-galium-spp">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="sweet-scented bedstraw" data-scientific="galium triflorum">
+<td class="cb-cell">
+<input aria-label="Sweet-scented Bedstraw — Galium triflorum" id="sp-galium-triflorum" name="species" type="checkbox" value="Galium triflorum"/>
+</td>
+<td class="col-common"><label for="sp-galium-triflorum">Sweet-scented Bedstraw</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Galium triflorum</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Sweet-scented Bedstraw" id="cv-galium-triflorum" name="coverage-galium-triflorum">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="wintergreen" data-scientific="gaultheria procumbens">
+<td class="cb-cell">
+<input aria-label="Wintergreen — Gaultheria procumbens" id="sp-gaultheria-procumbens" name="species" type="checkbox" value="Gaultheria procumbens"/>
+</td>
+<td class="col-common"><label for="sp-gaultheria-procumbens">Wintergreen</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Gaultheria procumbens</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Wintergreen" id="cv-gaultheria-procumbens" name="coverage-gaultheria-procumbens">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="wild geranium" data-scientific="geranium maculatum">
+<td class="cb-cell">
+<input aria-label="Wild Geranium — Geranium maculatum" id="sp-geranium-maculatum" name="species" type="checkbox" value="Geranium maculatum"/>
+</td>
+<td class="col-common"><label for="sp-geranium-maculatum">Wild Geranium</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Geranium maculatum</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Wild Geranium" id="cv-geranium-maculatum" name="coverage-geranium-maculatum">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="white avens" data-scientific="geum canadense">
+<td class="cb-cell">
+<input aria-label="White Avens — Geum canadense" id="sp-geum-canadense" name="species" type="checkbox" value="Geum canadense"/>
+</td>
+<td class="col-common"><label for="sp-geum-canadense">White Avens</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Geum canadense</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for White Avens" id="cv-geum-canadense" name="coverage-geum-canadense">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="woodland sunflower" data-scientific="helianthus strumosus">
+<td class="cb-cell">
+<input aria-label="Woodland Sunflower — Helianthus strumosus" id="sp-helianthus-strumosus" name="species" type="checkbox" value="Helianthus strumosus"/>
+</td>
+<td class="col-common"><label for="sp-helianthus-strumosus">Woodland Sunflower</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Helianthus strumosus</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Woodland Sunflower" id="cv-helianthus-strumosus" name="coverage-helianthus-strumosus">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="sharp-lobed hepatica" data-scientific="hepatica acutiloba">
+<td class="cb-cell">
+<input aria-label="Sharp-lobed Hepatica — Hepatica acutiloba [Anemone acutiloba]" id="sp-hepatica-acutiloba" name="species" type="checkbox" value="Hepatica acutiloba"/>
+</td>
+<td class="col-common"><label for="sp-hepatica-acutiloba">Sharp-lobed Hepatica</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Hepatica acutiloba</em> [<em>Anemone acutiloba</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Sharp-lobed Hepatica" id="cv-hepatica-acutiloba" name="coverage-hepatica-acutiloba">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="round-lobed hepatica" data-scientific="hepatica americana">
+<td class="cb-cell">
+<input aria-label="Round-lobed Hepatica — Hepatica americana [Anemone americana]" id="sp-hepatica-americana" name="species" type="checkbox" value="Hepatica americana"/>
+</td>
+<td class="col-common"><label for="sp-hepatica-americana">Round-lobed Hepatica</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Hepatica americana</em> [<em>Anemone americana</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Round-lobed Hepatica" id="cv-hepatica-americana" name="coverage-hepatica-americana">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="virginia waterleaf" data-scientific="hydrophyllum virginianum">
+<td class="cb-cell">
+<input aria-label="Virginia Waterleaf — Hydrophyllum virginianum" id="sp-hydrophyllum-virginianum" name="species" type="checkbox" value="Hydrophyllum virginianum"/>
+</td>
+<td class="col-common"><label for="sp-hydrophyllum-virginianum">Virginia Waterleaf</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Hydrophyllum virginianum</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Virginia Waterleaf" id="cv-hydrophyllum-virginianum" name="coverage-hydrophyllum-virginianum">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="jewelweed" data-scientific="impatiens capensis">
+<td class="cb-cell">
+<input aria-label="Jewelweed — Impatiens capensis" id="sp-impatiens-capensis" name="species" type="checkbox" value="Impatiens capensis"/>
+</td>
+<td class="col-common"><label for="sp-impatiens-capensis">Jewelweed</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Impatiens capensis</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Jewelweed" id="cv-impatiens-capensis" name="coverage-impatiens-capensis">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="wood nettle" data-scientific="laportea canadensis">
+<td class="cb-cell">
+<input aria-label="Wood Nettle — Laportea canadensis" id="sp-laportea-canadensis" name="species" type="checkbox" value="Laportea canadensis"/>
+</td>
+<td class="col-common"><label for="sp-laportea-canadensis">Wood Nettle</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Laportea canadensis</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Wood Nettle" id="cv-laportea-canadensis" name="coverage-laportea-canadensis">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="twinflower" data-scientific="linnaea borealis">
+<td class="cb-cell">
+<input aria-label="Twinflower — Linnaea borealis" id="sp-linnaea-borealis" name="species" type="checkbox" value="Linnaea borealis"/>
+</td>
+<td class="col-common"><label for="sp-linnaea-borealis">Twinflower</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Linnaea borealis</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Twinflower" id="cv-linnaea-borealis" name="coverage-linnaea-borealis">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="hoary puccoon" data-scientific="lithospermum canescens">
+<td class="cb-cell">
+<input aria-label="Hoary Puccoon — Lithospermum canescens" id="sp-lithospermum-canescens" name="species" type="checkbox" value="Lithospermum canescens"/>
+</td>
+<td class="col-common"><label for="sp-lithospermum-canescens">Hoary Puccoon</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Lithospermum canescens</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Hoary Puccoon" id="cv-lithospermum-canescens" name="coverage-lithospermum-canescens">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="common club-moss" data-scientific="lycopodium clavatum">
+<td class="cb-cell">
+<input aria-label="Common Club-moss — Lycopodium clavatum" id="sp-lycopodium-clavatum" name="species" type="checkbox" value="Lycopodium clavatum"/>
+</td>
+<td class="col-common"><label for="sp-lycopodium-clavatum">Common Club-moss</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Lycopodium clavatum</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Common Club-moss" id="cv-lycopodium-clavatum" name="coverage-lycopodium-clavatum">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="trailing christmas green" data-scientific="lycopodium complanatum">
+<td class="cb-cell">
+<input aria-label="Trailing Christmas Green — Lycopodium complanatum [Diphasiastrum sp.; Diphasiastrum complanatum; Diphasiastrum digitatum; Diphasiastrum tristachyum]" id="sp-lycopodium-complanatum" name="species" type="checkbox" value="Lycopodium complanatum"/>
+</td>
+<td class="col-common"><label for="sp-lycopodium-complanatum">Trailing Christmas Green</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Lycopodium complanatum</em> [<em>Diphasiastrum sp.</em>; <em>Diphasiastrum complanatum</em>; <em>Diphasiastrum digitatum</em>; <em>Diphasiastrum tristachyum</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Trailing Christmas Green" id="cv-lycopodium-complanatum" name="coverage-lycopodium-complanatum">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="shining club-moss" data-scientific="lycopodium lucidulum">
+<td class="cb-cell">
+<input aria-label="Shining Club-moss — Lycopodium lucidulum [Huperzia lucidula]" id="sp-lycopodium-lucidulum" name="species" type="checkbox" value="Lycopodium lucidulum"/>
+</td>
+<td class="col-common"><label for="sp-lycopodium-lucidulum">Shining Club-moss</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Lycopodium lucidulum</em> [<em>Huperzia lucidula</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Shining Club-moss" id="cv-lycopodium-lucidulum" name="coverage-lycopodium-lucidulum">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="ground-pine" data-scientific="lycopodium obscurum">
+<td class="cb-cell">
+<input aria-label="Ground-pine — Lycopodium obscurum [Dendrolycopodium sp.; Dendrolycopodium dendroideum; Dendrolycopodium hickeyi; Dendrolycopodium obscurum]" id="sp-lycopodium-obscurum" name="species" type="checkbox" value="Lycopodium obscurum"/>
+</td>
+<td class="col-common"><label for="sp-lycopodium-obscurum">Ground-pine</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Lycopodium obscurum</em> [<em>Dendrolycopodium sp.</em>; <em>Dendrolycopodium dendroideum</em>; <em>Dendrolycopodium hickeyi</em>; <em>Dendrolycopodium obscurum</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Ground-pine" id="cv-lycopodium-obscurum" name="coverage-lycopodium-obscurum">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="whorled loosestrife" data-scientific="lysimachia quadrifolia">
+<td class="cb-cell">
+<input aria-label="Whorled Loosestrife — Lysimachia quadrifolia" id="sp-lysimachia-quadrifolia" name="species" type="checkbox" value="Lysimachia quadrifolia"/>
+</td>
+<td class="col-common"><label for="sp-lysimachia-quadrifolia">Whorled Loosestrife</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Lysimachia quadrifolia</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Whorled Loosestrife" id="cv-lysimachia-quadrifolia" name="coverage-lysimachia-quadrifolia">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="wild lily-of-the-valley" data-scientific="maianthemum canadense">
+<td class="cb-cell">
+<input aria-label="Wild Lily-of-the-valley — Maianthemum canadense" id="sp-maianthemum-canadense" name="species" type="checkbox" value="Maianthemum canadense"/>
+</td>
+<td class="col-common"><label for="sp-maianthemum-canadense">Wild Lily-of-the-valley</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Maianthemum canadense</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Wild Lily-of-the-valley" id="cv-maianthemum-canadense" name="coverage-maianthemum-canadense">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="indian cucumber root" data-scientific="medeola virginiana">
+<td class="cb-cell">
+<input aria-label="Indian Cucumber Root — Medeola virginiana" id="sp-medeola-virginiana" name="species" type="checkbox" value="Medeola virginiana"/>
+</td>
+<td class="col-common"><label for="sp-medeola-virginiana">Indian Cucumber Root</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Medeola virginiana</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Indian Cucumber Root" id="cv-medeola-virginiana" name="coverage-medeola-virginiana">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="cow wheat" data-scientific="melampyrum lineare">
+<td class="cb-cell">
+<input aria-label="Cow Wheat — Melampyrum lineare" id="sp-melampyrum-lineare" name="species" type="checkbox" value="Melampyrum lineare"/>
+</td>
+<td class="col-common"><label for="sp-melampyrum-lineare">Cow Wheat</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Melampyrum lineare</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Cow Wheat" id="cv-melampyrum-lineare" name="coverage-melampyrum-lineare">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="partridgeberry" data-scientific="mitchella repens">
+<td class="cb-cell">
+<input aria-label="Partridgeberry — Mitchella repens" id="sp-mitchella-repens" name="species" type="checkbox" value="Mitchella repens"/>
+</td>
+<td class="col-common"><label for="sp-mitchella-repens">Partridgeberry</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Mitchella repens</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Partridgeberry" id="cv-mitchella-repens" name="coverage-mitchella-repens">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="miterwort" data-scientific="mitella diphylla">
+<td class="cb-cell">
+<input aria-label="Miterwort — Mitella diphylla" id="sp-mitella-diphylla" name="species" type="checkbox" value="Mitella diphylla"/>
+</td>
+<td class="col-common"><label for="sp-mitella-diphylla">Miterwort</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Mitella diphylla</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Miterwort" id="cv-mitella-diphylla" name="coverage-mitella-diphylla">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="naked miterwort" data-scientific="mitella nuda">
+<td class="cb-cell">
+<input aria-label="Naked Miterwort — Mitella nuda" id="sp-mitella-nuda" name="species" type="checkbox" value="Mitella nuda"/>
+</td>
+<td class="col-common"><label for="sp-mitella-nuda">Naked Miterwort</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Mitella nuda</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Naked Miterwort" id="cv-mitella-nuda" name="coverage-mitella-nuda">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="wild bergamont" data-scientific="monarda fistulosa">
+<td class="cb-cell">
+<input aria-label="Wild Bergamont — Monarda fistulosa" id="sp-monarda-fistulosa" name="species" type="checkbox" value="Monarda fistulosa"/>
+</td>
+<td class="col-common"><label for="sp-monarda-fistulosa">Wild Bergamont</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Monarda fistulosa</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Wild Bergamont" id="cv-monarda-fistulosa" name="coverage-monarda-fistulosa">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="sensitive fern" data-scientific="onoclea sensibilis">
+<td class="cb-cell">
+<input aria-label="Sensitive Fern — Onoclea sensibilis" id="sp-onoclea-sensibilis" name="species" type="checkbox" value="Onoclea sensibilis"/>
+</td>
+<td class="col-common"><label for="sp-onoclea-sensibilis">Sensitive Fern</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Onoclea sensibilis</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Sensitive Fern" id="cv-onoclea-sensibilis" name="coverage-onoclea-sensibilis">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="sweet cicely" data-scientific="osmorhiza claytoni">
+<td class="cb-cell">
+<input aria-label="Sweet Cicely — Osmorhiza claytoni [Osmorhiza claytonii]" id="sp-osmorhiza-claytoni" name="species" type="checkbox" value="Osmorhiza claytoni"/>
+</td>
+<td class="col-common"><label for="sp-osmorhiza-claytoni">Sweet Cicely</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Osmorhiza claytoni</em> [<em>Osmorhiza claytonii</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Sweet Cicely" id="cv-osmorhiza-claytoni" name="coverage-osmorhiza-claytoni">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="cinnamon fern" data-scientific="osmunda cinnamomea">
+<td class="cb-cell">
+<input aria-label="Cinnamon Fern — Osmunda cinnamomea [Osmundastrum cinnamomeum]" id="sp-osmunda-cinnamomea" name="species" type="checkbox" value="Osmunda cinnamomea"/>
+</td>
+<td class="col-common"><label for="sp-osmunda-cinnamomea">Cinnamon Fern</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Osmunda cinnamomea</em> [<em>Osmundastrum cinnamomeum</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Cinnamon Fern" id="cv-osmunda-cinnamomea" name="coverage-osmunda-cinnamomea">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="interrupted fern" data-scientific="osmunda claytoniana">
+<td class="cb-cell">
+<input aria-label="Interrupted Fern — Osmunda claytoniana [Osmundastrum cinnamomeum]" id="sp-osmunda-claytoniana" name="species" type="checkbox" value="Osmunda claytoniana"/>
+</td>
+<td class="col-common"><label for="sp-osmunda-claytoniana">Interrupted Fern</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Osmunda claytoniana</em> [<em>Osmundastrum cinnamomeum</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Interrupted Fern" id="cv-osmunda-claytoniana" name="coverage-osmunda-claytoniana">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="wood sorrel" data-scientific="oxalis montana">
+<td class="cb-cell">
+<input aria-label="Wood Sorrel — Oxalis montana" id="sp-oxalis-montana" name="species" type="checkbox" value="Oxalis montana"/>
+</td>
+<td class="col-common"><label for="sp-oxalis-montana">Wood Sorrel</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Oxalis montana</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Wood Sorrel" id="cv-oxalis-montana" name="coverage-oxalis-montana">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="virginia creeper" data-scientific="parthenocissus quinquefolia">
+<td class="cb-cell">
+<input aria-label="Virginia Creeper — Parthenocissus quinquefolia" id="sp-parthenocissus-quinquefolia" name="species" type="checkbox" value="Parthenocissus quinquefolia"/>
+</td>
+<td class="col-common"><label for="sp-parthenocissus-quinquefolia">Virginia Creeper</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Parthenocissus quinquefolia</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Virginia Creeper" id="cv-parthenocissus-quinquefolia" name="coverage-parthenocissus-quinquefolia">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="wood betony" data-scientific="pedicularis canadensis">
+<td class="cb-cell">
+<input aria-label="Wood Betony — Pedicularis canadensis" id="sp-pedicularis-canadensis" name="species" type="checkbox" value="Pedicularis canadensis"/>
+</td>
+<td class="col-common"><label for="sp-pedicularis-canadensis">Wood Betony</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Pedicularis canadensis</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Wood Betony" id="cv-pedicularis-canadensis" name="coverage-pedicularis-canadensis">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="sweet coltsfoot" data-scientific="petasites palmatus">
+<td class="cb-cell">
+<input aria-label="Sweet Coltsfoot — Petasites palmatus [Petasites frigidus]" id="sp-petasites-palmatus" name="species" type="checkbox" value="Petasites palmatus"/>
+</td>
+<td class="col-common"><label for="sp-petasites-palmatus">Sweet Coltsfoot</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Petasites palmatus</em> [<em>Petasites frigidus</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Sweet Coltsfoot" id="cv-petasites-palmatus" name="coverage-petasites-palmatus">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="lopseed" data-scientific="phryma leptostachya">
+<td class="cb-cell">
+<input aria-label="Lopseed — Phryma leptostachya" id="sp-phryma-leptostachya" name="species" type="checkbox" value="Phryma leptostachya"/>
+</td>
+<td class="col-common"><label for="sp-phryma-leptostachya">Lopseed</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Phryma leptostachya</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Lopseed" id="cv-phryma-leptostachya" name="coverage-phryma-leptostachya">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="mayapple" data-scientific="podophyllum peltatum">
+<td class="cb-cell">
+<input aria-label="Mayapple — Podophyllum peltatum" id="sp-podophyllum-peltatum" name="species" type="checkbox" value="Podophyllum peltatum"/>
+</td>
+<td class="col-common"><label for="sp-podophyllum-peltatum">Mayapple</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Podophyllum peltatum</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Mayapple" id="cv-podophyllum-peltatum" name="coverage-podophyllum-peltatum">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="fringed polygala" data-scientific="polygala paucifolia">
+<td class="cb-cell">
+<input aria-label="Fringed Polygala — Polygala paucifolia" id="sp-polygala-paucifolia" name="species" type="checkbox" value="Polygala paucifolia"/>
+</td>
+<td class="col-common"><label for="sp-polygala-paucifolia">Fringed Polygala</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Polygala paucifolia</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Fringed Polygala" id="cv-polygala-paucifolia" name="coverage-polygala-paucifolia">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="hairy solomon's seal" data-scientific="polygonatum pubescens">
+<td class="cb-cell">
+<input aria-label="Hairy Solomon's Seal — Polygonatum pubescens" id="sp-polygonatum-pubescens" name="species" type="checkbox" value="Polygonatum pubescens"/>
+</td>
+<td class="col-common"><label for="sp-polygonatum-pubescens">Hairy Solomon's Seal</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Polygonatum pubescens</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Hairy Solomon's Seal" id="cv-polygonatum-pubescens" name="coverage-polygonatum-pubescens">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="white lettuce" data-scientific="prenanthes alba">
+<td class="cb-cell">
+<input aria-label="White Lettuce — Prenanthes alba [Nabalus albus]" id="sp-prenanthes-alba" name="species" type="checkbox" value="Prenanthes alba"/>
+</td>
+<td class="col-common"><label for="sp-prenanthes-alba">White Lettuce</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Prenanthes alba</em> [<em>Nabalus albus</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for White Lettuce" id="cv-prenanthes-alba" name="coverage-prenanthes-alba">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="bracken fern" data-scientific="pteridium aquilinum">
+<td class="cb-cell">
+<input aria-label="Bracken Fern — Pteridium aquilinum" id="sp-pteridium-aquilinum" name="species" type="checkbox" value="Pteridium aquilinum"/>
+</td>
+<td class="col-common"><label for="sp-pteridium-aquilinum">Bracken Fern</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Pteridium aquilinum</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Bracken Fern" id="cv-pteridium-aquilinum" name="coverage-pteridium-aquilinum">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="bristly buttercup" data-scientific="ranunculus hispidus">
+<td class="cb-cell">
+<input aria-label="Bristly Buttercup — Ranunculus hispidus" id="sp-ranunculus-hispidus" name="species" type="checkbox" value="Ranunculus hispidus"/>
+</td>
+<td class="col-common"><label for="sp-ranunculus-hispidus">Bristly Buttercup</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Ranunculus hispidus</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Bristly Buttercup" id="cv-ranunculus-hispidus" name="coverage-ranunculus-hispidus">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="bloodroot" data-scientific="sanguinaria canadensis">
+<td class="cb-cell">
+<input aria-label="Bloodroot — Sanguinaria canadensis" id="sp-sanguinaria-canadensis" name="species" type="checkbox" value="Sanguinaria canadensis"/>
+</td>
+<td class="col-common"><label for="sp-sanguinaria-canadensis">Bloodroot</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Sanguinaria canadensis</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Bloodroot" id="cv-sanguinaria-canadensis" name="coverage-sanguinaria-canadensis">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="black snakeroot" data-scientific="sanicula marilandica">
+<td class="cb-cell">
+<input aria-label="Black Snakeroot — Sanicula marilandica" id="sp-sanicula-marilandica" name="species" type="checkbox" value="Sanicula marilandica"/>
+</td>
+<td class="col-common"><label for="sp-sanicula-marilandica">Black Snakeroot</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Sanicula marilandica</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Black Snakeroot" id="cv-sanicula-marilandica" name="coverage-sanicula-marilandica">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="false solomon's seal" data-scientific="smilacina racemosa">
+<td class="cb-cell">
+<input aria-label="False Solomon's Seal — Smilacina racemosa [Maianthemum racemosum]" id="sp-smilacina-racemosa" name="species" type="checkbox" value="Smilacina racemosa"/>
+</td>
+<td class="col-common"><label for="sp-smilacina-racemosa">False Solomon's Seal</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Smilacina racemosa</em> [<em>Maianthemum racemosum</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for False Solomon's Seal" id="cv-smilacina-racemosa" name="coverage-smilacina-racemosa">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="star-flowered solomon's seal" data-scientific="smilacina stellata">
+<td class="cb-cell">
+<input aria-label="Star-flowered Solomon's Seal — Smilacina stellata [Maianthemum stellatum]" id="sp-smilacina-stellata" name="species" type="checkbox" value="Smilacina stellata"/>
+</td>
+<td class="col-common"><label for="sp-smilacina-stellata">Star-flowered Solomon's Seal</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Smilacina stellata</em> [<em>Maianthemum stellatum</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Star-flowered Solomon's Seal" id="cv-smilacina-stellata" name="coverage-smilacina-stellata">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="carrion flower" data-scientific="smilax herbacea">
+<td class="cb-cell">
+<input aria-label="Carrion Flower — Smilax herbacea" id="sp-smilax-herbacea" name="species" type="checkbox" value="Smilax herbacea"/>
+</td>
+<td class="col-common"><label for="sp-smilax-herbacea">Carrion Flower</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Smilax herbacea</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Carrion Flower" id="cv-smilax-herbacea" name="coverage-smilax-herbacea">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="bristly greenbrier" data-scientific="smilax tamnoides">
+<td class="cb-cell">
+<input aria-label="Bristly Greenbrier — Smilax tamnoides" id="sp-smilax-tamnoides" name="species" type="checkbox" value="Smilax tamnoides"/>
+</td>
+<td class="col-common"><label for="sp-smilax-tamnoides">Bristly Greenbrier</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Smilax tamnoides</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Bristly Greenbrier" id="cv-smilax-tamnoides" name="coverage-smilax-tamnoides">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="zigzag goldenrod" data-scientific="solidago flexicaulis">
+<td class="cb-cell">
+<input aria-label="Zigzag Goldenrod — Solidago flexicaulis" id="sp-solidago-flexicaulis" name="species" type="checkbox" value="Solidago flexicaulis"/>
+</td>
+<td class="col-common"><label for="sp-solidago-flexicaulis">Zigzag Goldenrod</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Solidago flexicaulis</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Zigzag Goldenrod" id="cv-solidago-flexicaulis" name="coverage-solidago-flexicaulis">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="rosey twisted stalk" data-scientific="streptopus roseus">
+<td class="cb-cell">
+<input aria-label="Rosey Twisted Stalk — Streptopus roseus [Streptopus lanceolatus]" id="sp-streptopus-roseus" name="species" type="checkbox" value="Streptopus roseus"/>
+</td>
+<td class="col-common"><label for="sp-streptopus-roseus">Rosey Twisted Stalk</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Streptopus roseus</em> [<em>Streptopus lanceolatus</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Rosey Twisted Stalk" id="cv-streptopus-roseus" name="coverage-streptopus-roseus">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="skunk cabbage" data-scientific="symplocarpus foetidus">
+<td class="cb-cell">
+<input aria-label="Skunk Cabbage — Symplocarpus foetidus" id="sp-symplocarpus-foetidus" name="species" type="checkbox" value="Symplocarpus foetidus"/>
+</td>
+<td class="col-common"><label for="sp-symplocarpus-foetidus">Skunk Cabbage</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Symplocarpus foetidus</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Skunk Cabbage" id="cv-symplocarpus-foetidus" name="coverage-symplocarpus-foetidus">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="early meadow rue" data-scientific="thalictrum dioicum">
+<td class="cb-cell">
+<input aria-label="Early Meadow Rue — Thalictrum dioicum" id="sp-thalictrum-dioicum" name="species" type="checkbox" value="Thalictrum dioicum"/>
+</td>
+<td class="col-common"><label for="sp-thalictrum-dioicum">Early Meadow Rue</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Thalictrum dioicum</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Early Meadow Rue" id="cv-thalictrum-dioicum" name="coverage-thalictrum-dioicum">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="starflower" data-scientific="trientalis borealis">
+<td class="cb-cell">
+<input aria-label="Starflower — Trientalis borealis [Lysimachia borealis]" id="sp-trientalis-borealis" name="species" type="checkbox" value="Trientalis borealis"/>
+</td>
+<td class="col-common"><label for="sp-trientalis-borealis">Starflower</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Trientalis borealis</em> [<em>Lysimachia borealis</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Starflower" id="cv-trientalis-borealis" name="coverage-trientalis-borealis">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="large flowered trillium" data-scientific="trillium grandiflorum">
+<td class="cb-cell">
+<input aria-label="Large Flowered Trillium — Trillium grandiflorum" id="sp-trillium-grandiflorum" name="species" type="checkbox" value="Trillium grandiflorum"/>
+</td>
+<td class="col-common"><label for="sp-trillium-grandiflorum">Large Flowered Trillium</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Trillium grandiflorum</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Large Flowered Trillium" id="cv-trillium-grandiflorum" name="coverage-trillium-grandiflorum">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="orange horse-gentian" data-scientific="triosteum aurantiacum">
+<td class="cb-cell">
+<input aria-label="Orange Horse-gentian — Triosteum aurantiacum" id="sp-triosteum-aurantiacum" name="species" type="checkbox" value="Triosteum aurantiacum"/>
+</td>
+<td class="col-common"><label for="sp-triosteum-aurantiacum">Orange Horse-gentian</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Triosteum aurantiacum</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Orange Horse-gentian" id="cv-triosteum-aurantiacum" name="coverage-triosteum-aurantiacum">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="large-flowered bellwort" data-scientific="uvularia grandiflora">
+<td class="cb-cell">
+<input aria-label="Large-flowered Bellwort — Uvularia grandiflora" id="sp-uvularia-grandiflora" name="species" type="checkbox" value="Uvularia grandiflora"/>
+</td>
+<td class="col-common"><label for="sp-uvularia-grandiflora">Large-flowered Bellwort</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Uvularia grandiflora</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Large-flowered Bellwort" id="cv-uvularia-grandiflora" name="coverage-uvularia-grandiflora">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="sessile-leaved bellwort" data-scientific="uvularia sessilifolia">
+<td class="cb-cell">
+<input aria-label="Sessile-leaved Bellwort — Uvularia sessilifolia" id="sp-uvularia-sessilifolia" name="species" type="checkbox" value="Uvularia sessilifolia"/>
+</td>
+<td class="col-common"><label for="sp-uvularia-sessilifolia">Sessile-leaved Bellwort</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Uvularia sessilifolia</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Sessile-leaved Bellwort" id="cv-uvularia-sessilifolia" name="coverage-uvularia-sessilifolia">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="canadian white violet" data-scientific="viola canadensis">
+<td class="cb-cell">
+<input aria-label="Canadian White Violet — Viola canadensis" id="sp-viola-canadensis" name="species" type="checkbox" value="Viola canadensis"/>
+</td>
+<td class="col-common"><label for="sp-viola-canadensis">Canadian White Violet</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Viola canadensis</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Canadian White Violet" id="cv-viola-canadensis" name="coverage-viola-canadensis">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="smooth yellow violet" data-scientific="viola pensylvanica">
+<td class="cb-cell">
+<input aria-label="Smooth Yellow Violet — Viola pensylvanica" id="sp-viola-pensylvanica" name="species" type="checkbox" value="Viola pensylvanica"/>
+</td>
+<td class="col-common"><label for="sp-viola-pensylvanica">Smooth Yellow Violet</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Viola pensylvanica</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Smooth Yellow Violet" id="cv-viola-pensylvanica" name="coverage-viola-pensylvanica">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="downy yellow violet" data-scientific="viola pubescens">
+<td class="cb-cell">
+<input aria-label="Downy Yellow Violet — Viola pubescens (Viola eriocarpa)" id="sp-viola-pubescens" name="species" type="checkbox" value="Viola pubescens"/>
+</td>
+<td class="col-common"><label for="sp-viola-pubescens">Downy Yellow Violet</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Viola pubescens</em> (<em>Viola eriocarpa</em>)</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Downy Yellow Violet" id="cv-viola-pubescens" name="coverage-viola-pubescens">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="riverbank grape" data-scientific="vitis riparia">
+<td class="cb-cell">
+<input aria-label="Riverbank Grape — Vitis riparia" id="sp-vitis-riparia" name="species" type="checkbox" value="Vitis riparia"/>
+</td>
+<td class="col-common"><label for="sp-vitis-riparia">Riverbank Grape</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Vitis riparia</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Riverbank Grape" id="cv-vitis-riparia" name="coverage-vitis-riparia">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="barren strawberry" data-scientific="waldsteinia fragarioides">
+<td class="cb-cell">
+<input aria-label="Barren Strawberry — Waldsteinia fragarioides [Geum fragarioides]" id="sp-waldsteinia-fragarioides" name="species" type="checkbox" value="Waldsteinia fragarioides"/>
+</td>
+<td class="col-common"><label for="sp-waldsteinia-fragarioides">Barren Strawberry</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Waldsteinia fragarioides</em> [<em>Geum fragarioides</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Barren Strawberry" id="cv-waldsteinia-fragarioides" name="coverage-waldsteinia-fragarioides">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr><tr data-custom="true">
+<td class="cb-cell"><input aria-label="Custom species 1" id="sp-herbs-custom-1" name="species" type="checkbox" value="custom-herbs-custom-1"/></td>
+<td class="col-common"><input aria-label="Custom common name 1" autocomplete="off" id="cn-herbs-custom-1" placeholder="Common name" class="custom-species-input" type="text"/></td>
+<td class="col-scientific"><input aria-label="Custom scientific name 1" autocomplete="off" id="sn-herbs-custom-1" placeholder="Scientific name" class="custom-species-input custom-scientific-input" type="text"/></td>
+<td class="cov-cell"><select aria-label="Coverage class for custom species 1" id="cv-herbs-custom-1" name="coverage-herbs-custom-1">
+<option value="">Select</option>
+<option value="1">1 – Present/trace &lt;1%</option>
+<option value="2">2 – Common 1–5%</option>
+<option value="3">3 – Well represented 5–25%</option>
+<option value="4">4 – Abundant &gt;25%</option>
+</select></td>
+</tr>
+<tr data-custom="true">
+<td class="cb-cell"><input aria-label="Custom species 2" id="sp-herbs-custom-2" name="species" type="checkbox" value="custom-herbs-custom-2"/></td>
+<td class="col-common"><input aria-label="Custom common name 2" autocomplete="off" id="cn-herbs-custom-2" placeholder="Common name" class="custom-species-input" type="text"/></td>
+<td class="col-scientific"><input aria-label="Custom scientific name 2" autocomplete="off" id="sn-herbs-custom-2" placeholder="Scientific name" class="custom-species-input custom-scientific-input" type="text"/></td>
+<td class="cov-cell"><select aria-label="Coverage class for custom species 2" id="cv-herbs-custom-2" name="coverage-herbs-custom-2">
+<option value="">Select</option>
+<option value="1">1 – Present/trace &lt;1%</option>
+<option value="2">2 – Common 1–5%</option>
+<option value="3">3 – Well represented 5–25%</option>
+<option value="4">4 – Abundant &gt;25%</option>
+</select></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="add-custom-wrap"><button type="button" class="btn btn-secondary add-custom-btn" data-section="herbs">+ Add Custom Species</button></div>
+</details>
+<details class="section-accordion" open>
+<summary class="section-heading shrubs">
+
+<svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="22"><circle cx="12" cy="9" r="4"></circle><path d="M12 13v9"></path><path d="M8 17c-3-1-5-3.5-5-6.5"></path><path d="M16 17c3-1 5-3.5 5-6.5"></path></svg>
+<h2 id="sec-shrubs">Shrubs</h2>
+<span class="section-count">28 species</span>
+
+<span class="accordion-chevron" aria-hidden="true">▾</span>
+</summary>
+
+<div class="species-table-wrap">
+<div class="mobile-sort" role="group" aria-label="Sort shrubs">
+<span class="mobile-sort-label">Sort by</span>
+<button type="button" class="mobile-sort-btn" data-table="table-shrubs" data-col="common" aria-pressed="false">Common</button>
+<button type="button" class="mobile-sort-btn" data-table="table-shrubs" data-col="scientific" aria-pressed="false">Scientific</button>
+</div>
+<table aria-label="Shrubs" class="species-table" id="table-shrubs">
+<thead>
+<tr>
+<th class="th-check" scope="col">Present</th>
+<th aria-sort="none" class="sortable" data-col="common" data-table="table-shrubs" scope="col"><button type="button" class="th-sort-btn">Common Name<i aria-hidden="true" class="sort-icon"></i></button></th>
+<th aria-sort="none" class="sortable" data-col="scientific" data-table="table-shrubs" scope="col"><button type="button" class="th-sort-btn">Scientific Name<i aria-hidden="true" class="sort-icon"></i></button></th>
+<th class="th-cov" scope="col">Coverage Class</th>
+</tr>
+</thead>
+<tbody>
+<tr data-common="mountain maple" data-scientific="acer spicatum">
+<td class="cb-cell">
+<input aria-label="Mountain Maple — Acer spicatum" id="sp-acer-spicatum" name="species" type="checkbox" value="Acer spicatum"/>
+</td>
+<td class="col-common"><label for="sp-acer-spicatum">Mountain Maple</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Acer spicatum</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Mountain Maple" id="cv-acer-spicatum" name="coverage-acer-spicatum">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="speckled alder" data-scientific="alnus rugosa">
+<td class="cb-cell">
+<input aria-label="Speckled Alder — Alnus rugosa [Alnus incana]" id="sp-alnus-rugosa" name="species" type="checkbox" value="Alnus rugosa"/>
+</td>
+<td class="col-common"><label for="sp-alnus-rugosa">Speckled Alder</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Alnus rugosa</em> [<em>Alnus incana</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Speckled Alder" id="cv-alnus-rugosa" name="coverage-alnus-rugosa">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="juneberry" data-scientific="amelanchier spp.">
+<td class="cb-cell">
+<input aria-label="Juneberry — Amelanchier spp." id="sp-amelanchier-spp" name="species" type="checkbox" value="Amelanchier spp."/>
+</td>
+<td class="col-common"><label for="sp-amelanchier-spp">Juneberry</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Amelanchier spp.</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Juneberry" id="cv-amelanchier-spp" name="coverage-amelanchier-spp">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="black chokeberry" data-scientific="aronia melanocarpa">
+<td class="cb-cell">
+<input aria-label="Black Chokeberry — Aronia melanocarpa" id="sp-aronia-melanocarpa" name="species" type="checkbox" value="Aronia melanocarpa"/>
+</td>
+<td class="col-common"><label for="sp-aronia-melanocarpa">Black Chokeberry</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Aronia melanocarpa</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Black Chokeberry" id="cv-aronia-melanocarpa" name="coverage-aronia-melanocarpa">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="new jersey tea" data-scientific="ceanothus americanus">
+<td class="cb-cell">
+<input aria-label="New Jersey Tea — Ceanothus americanus" id="sp-ceanothus-americanus" name="species" type="checkbox" value="Ceanothus americanus"/>
+</td>
+<td class="col-common"><label for="sp-ceanothus-americanus">New Jersey Tea</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Ceanothus americanus</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for New Jersey Tea" id="cv-ceanothus-americanus" name="coverage-ceanothus-americanus">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="sweetfern" data-scientific="comptonia peregrina">
+<td class="cb-cell">
+<input aria-label="Sweetfern — Comptonia peregrina" id="sp-comptonia-peregrina" name="species" type="checkbox" value="Comptonia peregrina"/>
+</td>
+<td class="col-common"><label for="sp-comptonia-peregrina">Sweetfern</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Comptonia peregrina</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Sweetfern" id="cv-comptonia-peregrina" name="coverage-comptonia-peregrina">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="alternate-leaved dogwood" data-scientific="cornus alternifolia">
+<td class="cb-cell">
+<input aria-label="Alternate-leaved Dogwood — Cornus alternifolia" id="sp-cornus-alternifolia" name="species" type="checkbox" value="Cornus alternifolia"/>
+</td>
+<td class="col-common"><label for="sp-cornus-alternifolia">Alternate-leaved Dogwood</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Cornus alternifolia</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Alternate-leaved Dogwood" id="cv-cornus-alternifolia" name="coverage-cornus-alternifolia">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="gray dogwood" data-scientific="cornus racemosa">
+<td class="cb-cell">
+<input aria-label="Gray Dogwood — Cornus racemosa" id="sp-cornus-racemosa" name="species" type="checkbox" value="Cornus racemosa"/>
+</td>
+<td class="col-common"><label for="sp-cornus-racemosa">Gray Dogwood</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Cornus racemosa</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Gray Dogwood" id="cv-cornus-racemosa" name="coverage-cornus-racemosa">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="red-osier dogwood" data-scientific="cornus stolonifera">
+<td class="cb-cell">
+<input aria-label="Red-osier Dogwood — Cornus stolonifera [Cornus sericea]" id="sp-cornus-stolonifera" name="species" type="checkbox" value="Cornus stolonifera"/>
+</td>
+<td class="col-common"><label for="sp-cornus-stolonifera">Red-osier Dogwood</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Cornus stolonifera</em> [<em>Cornus sericea</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Red-osier Dogwood" id="cv-cornus-stolonifera" name="coverage-cornus-stolonifera">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="beaked hazelnut" data-scientific="corylus cornuta">
+<td class="cb-cell">
+<input aria-label="Beaked Hazelnut — Corylus cornuta" id="sp-corylus-cornuta" name="species" type="checkbox" value="Corylus cornuta"/>
+</td>
+<td class="col-common"><label for="sp-corylus-cornuta">Beaked Hazelnut</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Corylus cornuta</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Beaked Hazelnut" id="cv-corylus-cornuta" name="coverage-corylus-cornuta">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="hawthorn" data-scientific="crataegus spp.">
+<td class="cb-cell">
+<input aria-label="Hawthorn — Crataegus spp." id="sp-crataegus-spp" name="species" type="checkbox" value="Crataegus spp."/>
+</td>
+<td class="col-common"><label for="sp-crataegus-spp">Hawthorn</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Crataegus spp.</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Hawthorn" id="cv-crataegus-spp" name="coverage-crataegus-spp">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="bush honeysuckle" data-scientific="diervilla lonicera">
+<td class="cb-cell">
+<input aria-label="Bush Honeysuckle — Diervilla lonicera" id="sp-diervilla-lonicera" name="species" type="checkbox" value="Diervilla lonicera"/>
+</td>
+<td class="col-common"><label for="sp-diervilla-lonicera">Bush Honeysuckle</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Diervilla lonicera</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Bush Honeysuckle" id="cv-diervilla-lonicera" name="coverage-diervilla-lonicera">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="leatherwood" data-scientific="dirca palustris">
+<td class="cb-cell">
+<input aria-label="Leatherwood — Dirca palustris" id="sp-dirca-palustris" name="species" type="checkbox" value="Dirca palustris"/>
+</td>
+<td class="col-common"><label for="sp-dirca-palustris">Leatherwood</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Dirca palustris</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Leatherwood" id="cv-dirca-palustris" name="coverage-dirca-palustris">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="black huckleberry" data-scientific="gaylussacia baccata">
+<td class="cb-cell">
+<input aria-label="Black Huckleberry — Gaylussacia baccata" id="sp-gaylussacia-baccata" name="species" type="checkbox" value="Gaylussacia baccata"/>
+</td>
+<td class="col-common"><label for="sp-gaylussacia-baccata">Black Huckleberry</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Gaylussacia baccata</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Black Huckleberry" id="cv-gaylussacia-baccata" name="coverage-gaylussacia-baccata">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="witch hazel" data-scientific="hamamelis virginiana">
+<td class="cb-cell">
+<input aria-label="Witch Hazel — Hamamelis virginiana" id="sp-hamamelis-virginiana" name="species" type="checkbox" value="Hamamelis virginiana"/>
+</td>
+<td class="col-common"><label for="sp-hamamelis-virginiana">Witch Hazel</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Hamamelis virginiana</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Witch Hazel" id="cv-hamamelis-virginiana" name="coverage-hamamelis-virginiana">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="winterberry" data-scientific="ilex verticillata">
+<td class="cb-cell">
+<input aria-label="Winterberry — Ilex verticillata" id="sp-ilex-verticillata" name="species" type="checkbox" value="Ilex verticillata"/>
+</td>
+<td class="col-common"><label for="sp-ilex-verticillata">Winterberry</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Ilex verticillata</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Winterberry" id="cv-ilex-verticillata" name="coverage-ilex-verticillata">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="american-fly honeysuckle" data-scientific="lonicera canadensis">
+<td class="cb-cell">
+<input aria-label="American-fly Honeysuckle — Lonicera canadensis" id="sp-lonicera-canadensis" name="species" type="checkbox" value="Lonicera canadensis"/>
+</td>
+<td class="col-common"><label for="sp-lonicera-canadensis">American-fly Honeysuckle</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Lonicera canadensis</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for American-fly Honeysuckle" id="cv-lonicera-canadensis" name="coverage-lonicera-canadensis">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="honeysuckle" data-scientific="lonicera spp.">
+<td class="cb-cell">
+<input aria-label="Honeysuckle — Lonicera spp." id="sp-lonicera-spp" name="species" type="checkbox" value="Lonicera spp."/>
+</td>
+<td class="col-common"><label for="sp-lonicera-spp">Honeysuckle</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Lonicera spp.</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Honeysuckle" id="cv-lonicera-spp" name="coverage-lonicera-spp">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="pin cherry" data-scientific="prunus pensylvanica">
+<td class="cb-cell">
+<input aria-label="Pin Cherry — Prunus pensylvanica" id="sp-prunus-pensylvanica" name="species" type="checkbox" value="Prunus pensylvanica"/>
+</td>
+<td class="col-common"><label for="sp-prunus-pensylvanica">Pin Cherry</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Prunus pensylvanica</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Pin Cherry" id="cv-prunus-pensylvanica" name="coverage-prunus-pensylvanica">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="choke cherry" data-scientific="prunus virginiana">
+<td class="cb-cell">
+<input aria-label="Choke Cherry — Prunus virginiana" id="sp-prunus-virginiana" name="species" type="checkbox" value="Prunus virginiana"/>
+</td>
+<td class="col-common"><label for="sp-prunus-virginiana">Choke Cherry</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Prunus virginiana</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Choke Cherry" id="cv-prunus-virginiana" name="coverage-prunus-virginiana">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="common buckthorn" data-scientific="rhamnus cathartica">
+<td class="cb-cell">
+<input aria-label="Common Buckthorn — Rhamnus cathartica" id="sp-rhamnus-cathartica" name="species" type="checkbox" value="Rhamnus cathartica"/>
+</td>
+<td class="col-common"><label for="sp-rhamnus-cathartica">Common Buckthorn</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Rhamnus cathartica</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Common Buckthorn" id="cv-rhamnus-cathartica" name="coverage-rhamnus-cathartica">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="poison ivy" data-scientific="rhus radicans">
+<td class="cb-cell">
+<input aria-label="Poison Ivy — Rhus radicans [Toxicodendron sp.]" id="sp-rhus-radicans" name="species" type="checkbox" value="Rhus radicans"/>
+</td>
+<td class="col-common"><label for="sp-rhus-radicans">Poison Ivy</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Rhus radicans</em> [<em>Toxicodendron sp.</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Poison Ivy" id="cv-rhus-radicans" name="coverage-rhus-radicans">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="gooseberries / currants" data-scientific="ribes spp.">
+<td class="cb-cell">
+<input aria-label="Gooseberries / Currants — Ribes spp." id="sp-ribes-spp" name="species" type="checkbox" value="Ribes spp."/>
+</td>
+<td class="col-common"><label for="sp-ribes-spp">Gooseberries / Currants</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Ribes spp.</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Gooseberries / Currants" id="cv-ribes-spp" name="coverage-ribes-spp">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="roses" data-scientific="rosa spp.">
+<td class="cb-cell">
+<input aria-label="Roses — Rosa spp." id="sp-rosa-spp" name="species" type="checkbox" value="Rosa spp."/>
+</td>
+<td class="col-common"><label for="sp-rosa-spp">Roses</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Rosa spp.</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Roses" id="cv-rosa-spp" name="coverage-rosa-spp">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="northern dewberry" data-scientific="rubus flagellaris">
+<td class="cb-cell">
+<input aria-label="Northern Dewberry — Rubus flagellaris" id="sp-rubus-flagellaris" name="species" type="checkbox" value="Rubus flagellaris"/>
+</td>
+<td class="col-common"><label for="sp-rubus-flagellaris">Northern Dewberry</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Rubus flagellaris</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Northern Dewberry" id="cv-rubus-flagellaris" name="coverage-rubus-flagellaris">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="swamp dewberry" data-scientific="rubus hispidus">
+<td class="cb-cell">
+<input aria-label="Swamp Dewberry — Rubus hispidus" id="sp-rubus-hispidus" name="species" type="checkbox" value="Rubus hispidus"/>
+</td>
+<td class="col-common"><label for="sp-rubus-hispidus">Swamp Dewberry</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Rubus hispidus</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Swamp Dewberry" id="cv-rubus-hispidus" name="coverage-rubus-hispidus">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="thimbleberry" data-scientific="rubus parviflorus">
+<td class="cb-cell">
+<input aria-label="Thimbleberry — Rubus parviflorus" id="sp-rubus-parviflorus" name="species" type="checkbox" value="Rubus parviflorus"/>
+</td>
+<td class="col-common"><label for="sp-rubus-parviflorus">Thimbleberry</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Rubus parviflorus</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Thimbleberry" id="cv-rubus-parviflorus" name="coverage-rubus-parviflorus">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="dwarf raspberry" data-scientific="rubus pubescens">
+<td class="cb-cell">
+<input aria-label="Dwarf Raspberry — Rubus pubescens" id="sp-rubus-pubescens" name="species" type="checkbox" value="Rubus pubescens"/>
+</td>
+<td class="col-common"><label for="sp-rubus-pubescens">Dwarf Raspberry</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Rubus pubescens</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Dwarf Raspberry" id="cv-rubus-pubescens" name="coverage-rubus-pubescens">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="blackberry/raspberry" data-scientific="rubus spp.">
+<td class="cb-cell">
+<input aria-label="Blackberry/Raspberry — Rubus spp." id="sp-rubus-spp" name="species" type="checkbox" value="Rubus spp."/>
+</td>
+<td class="col-common"><label for="sp-rubus-spp">Blackberry/Raspberry</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Rubus spp.</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Blackberry/Raspberry" id="cv-rubus-spp" name="coverage-rubus-spp">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="red-berried elder" data-scientific="sambucus pubens">
+<td class="cb-cell">
+<input aria-label="Red-berried Elder — Sambucus pubens [Sambucus racemosa]" id="sp-sambucus-pubens" name="species" type="checkbox" value="Sambucus pubens"/>
+</td>
+<td class="col-common"><label for="sp-sambucus-pubens">Red-berried Elder</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Sambucus pubens</em> [<em>Sambucus racemosa</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Red-berried Elder" id="cv-sambucus-pubens" name="coverage-sambucus-pubens">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="low sweet blueberry" data-scientific="vaccinium angustifolium">
+<td class="cb-cell">
+<input aria-label="Low Sweet Blueberry — Vaccinium angustifolium [Vaccinium myrtilloides]" id="sp-vaccinium-angustifolium" name="species" type="checkbox" value="Vaccinium angustifolium"/>
+</td>
+<td class="col-common"><label for="sp-vaccinium-angustifolium">Low Sweet Blueberry</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Vaccinium angustifolium</em> [<em>Vaccinium myrtilloides</em>]</span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Low Sweet Blueberry" id="cv-vaccinium-angustifolium" name="coverage-vaccinium-angustifolium">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="maple-leaved viburnum" data-scientific="viburnum acerifolium">
+<td class="cb-cell">
+<input aria-label="Maple-leaved Viburnum — Viburnum acerifolium" id="sp-viburnum-acerifolium" name="species" type="checkbox" value="Viburnum acerifolium"/>
+</td>
+<td class="col-common"><label for="sp-viburnum-acerifolium">Maple-leaved Viburnum</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Viburnum acerifolium</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Maple-leaved Viburnum" id="cv-viburnum-acerifolium" name="coverage-viburnum-acerifolium">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="nannyberry" data-scientific="viburnum lentago">
+<td class="cb-cell">
+<input aria-label="Nannyberry — Viburnum lentago" id="sp-viburnum-lentago" name="species" type="checkbox" value="Viburnum lentago"/>
+</td>
+<td class="col-common"><label for="sp-viburnum-lentago">Nannyberry</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Viburnum lentago</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Nannyberry" id="cv-viburnum-lentago" name="coverage-viburnum-lentago">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr>
+<tr data-common="downy arrowwood" data-scientific="viburnum rafinesquianum">
+<td class="cb-cell">
+<input aria-label="Downy Arrowwood — Viburnum rafinesquianum" id="sp-viburnum-rafinesquianum" name="species" type="checkbox" value="Viburnum rafinesquianum"/>
+</td>
+<td class="col-common"><label for="sp-viburnum-rafinesquianum">Downy Arrowwood</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Viburnum rafinesquianum</em></span></td>
+<td class="cov-cell">
+<select aria-label="Coverage class for Downy Arrowwood" id="cv-viburnum-rafinesquianum" name="coverage-viburnum-rafinesquianum">
+<option value="">— Select —</option>
+<option value="1">1 – Present/trace (&lt;1%)</option>
+<option value="2">2 – Common (1–5%)</option>
+<option value="3">3 – Well represented (5–25%)</option>
+<option value="4">4 – Abundant (&gt;25%)</option>
+</select>
+</td>
+</tr><tr data-custom="true">
+<td class="cb-cell"><input aria-label="Custom species 1" id="sp-shrubs-custom-1" name="species" type="checkbox" value="custom-shrubs-custom-1"/></td>
+<td class="col-common"><input aria-label="Custom common name 1" autocomplete="off" id="cn-shrubs-custom-1" placeholder="Common name" class="custom-species-input" type="text"/></td>
+<td class="col-scientific"><input aria-label="Custom scientific name 1" autocomplete="off" id="sn-shrubs-custom-1" placeholder="Scientific name" class="custom-species-input custom-scientific-input" type="text"/></td>
+<td class="cov-cell"><select aria-label="Coverage class for custom species 1" id="cv-shrubs-custom-1" name="coverage-shrubs-custom-1">
+<option value="">Select</option>
+<option value="1">1 – Present/trace &lt;1%</option>
+<option value="2">2 – Common 1–5%</option>
+<option value="3">3 – Well represented 5–25%</option>
+<option value="4">4 – Abundant &gt;25%</option>
+</select></td>
+</tr>
+<tr data-custom="true">
+<td class="cb-cell"><input aria-label="Custom species 2" id="sp-shrubs-custom-2" name="species" type="checkbox" value="custom-shrubs-custom-2"/></td>
+<td class="col-common"><input aria-label="Custom common name 2" autocomplete="off" id="cn-shrubs-custom-2" placeholder="Common name" class="custom-species-input" type="text"/></td>
+<td class="col-scientific"><input aria-label="Custom scientific name 2" autocomplete="off" id="sn-shrubs-custom-2" placeholder="Scientific name" class="custom-species-input custom-scientific-input" type="text"/></td>
+<td class="cov-cell"><select aria-label="Coverage class for custom species 2" id="cv-shrubs-custom-2" name="coverage-shrubs-custom-2">
+<option value="">Select</option>
+<option value="1">1 – Present/trace &lt;1%</option>
+<option value="2">2 – Common 1–5%</option>
+<option value="3">3 – Well represented 5–25%</option>
+<option value="4">4 – Abundant &gt;25%</option>
+</select></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="add-custom-wrap"><button type="button" class="btn btn-secondary add-custom-btn" data-section="shrubs">+ Add Custom Species</button></div>
+</details>
+<details class="section-accordion" open>
+<summary class="section-heading trees">
+
+<svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="22"><path d="M12 22V12"></path><path d="M20 8c0 4.418-3.582 8-8 8S4 12.418 4 8 7.582 0 12 0s8 3.582 8 8z"></path></svg>
+<h2 id="sec-trees">Trees</h2>
+<span class="section-count">28 species</span>
+
+<span class="accordion-chevron" aria-hidden="true">▾</span>
+</summary>
+
+<div class="species-table-wrap">
+<div class="mobile-sort" role="group" aria-label="Sort trees">
+<span class="mobile-sort-label">Sort by</span>
+<button type="button" class="mobile-sort-btn" data-table="table-trees" data-col="common" aria-pressed="false">Common</button>
+<button type="button" class="mobile-sort-btn" data-table="table-trees" data-col="scientific" aria-pressed="false">Scientific</button>
+</div>
+<table aria-label="Trees" class="species-table" id="table-trees">
+<thead>
+<tr>
+<th class="th-check" scope="col">Present</th>
+<th aria-sort="none" class="sortable" data-col="common" data-table="table-trees" scope="col"><button type="button" class="th-sort-btn">Common Name<i aria-hidden="true" class="sort-icon"></i></button></th>
+<th aria-sort="none" class="sortable" data-col="scientific" data-table="table-trees" scope="col"><button type="button" class="th-sort-btn">Scientific Name<i aria-hidden="true" class="sort-icon"></i></button></th>
+</tr>
+</thead>
+<tbody>
+<tr data-common="balsam fir" data-scientific="abies balsamea">
+<td class="cb-cell">
+<input aria-label="Balsam Fir — Abies balsamea" id="sp-abies-balsamea" name="species" type="checkbox" value="Abies balsamea"/>
+</td>
+<td class="col-common"><label for="sp-abies-balsamea">Balsam Fir</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Abies balsamea</em></span></td>
+</tr>
+<tr data-common="boxelder" data-scientific="acer negundo">
+<td class="cb-cell">
+<input aria-label="Boxelder — Acer negundo" id="sp-acer-negundo" name="species" type="checkbox" value="Acer negundo"/>
+</td>
+<td class="col-common"><label for="sp-acer-negundo">Boxelder</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Acer negundo</em></span></td>
+</tr>
+<tr data-common="red maple" data-scientific="acer rubrum">
+<td class="cb-cell">
+<input aria-label="Red Maple — Acer rubrum" id="sp-acer-rubrum" name="species" type="checkbox" value="Acer rubrum"/>
+</td>
+<td class="col-common"><label for="sp-acer-rubrum">Red Maple</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Acer rubrum</em></span></td>
+</tr>
+<tr data-common="sugar maple" data-scientific="acer saccharum">
+<td class="cb-cell">
+<input aria-label="Sugar Maple — Acer saccharum" id="sp-acer-saccharum" name="species" type="checkbox" value="Acer saccharum"/>
+</td>
+<td class="col-common"><label for="sp-acer-saccharum">Sugar Maple</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Acer saccharum</em></span></td>
+</tr>
+<tr data-common="yellow birch" data-scientific="betula alleghaniensis">
+<td class="cb-cell">
+<input aria-label="Yellow Birch — Betula alleghaniensis" id="sp-betula-alleghaniensis" name="species" type="checkbox" value="Betula alleghaniensis"/>
+</td>
+<td class="col-common"><label for="sp-betula-alleghaniensis">Yellow Birch</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Betula alleghaniensis</em></span></td>
+</tr>
+<tr data-common="paper birch" data-scientific="betula papyrifera">
+<td class="cb-cell">
+<input aria-label="Paper Birch — Betula papyrifera" id="sp-betula-papyrifera" name="species" type="checkbox" value="Betula papyrifera"/>
+</td>
+<td class="col-common"><label for="sp-betula-papyrifera">Paper Birch</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Betula papyrifera</em></span></td>
+</tr>
+<tr data-common="american hornbeam" data-scientific="carpinus caroliniana">
+<td class="cb-cell">
+<input aria-label="American Hornbeam — Carpinus caroliniana" id="sp-carpinus-caroliniana" name="species" type="checkbox" value="Carpinus caroliniana"/>
+</td>
+<td class="col-common"><label for="sp-carpinus-caroliniana">American Hornbeam</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Carpinus caroliniana</em></span></td>
+</tr>
+<tr data-common="bitternut hickory" data-scientific="carya cordiformis">
+<td class="cb-cell">
+<input aria-label="Bitternut Hickory — Carya cordiformis" id="sp-carya-cordiformis" name="species" type="checkbox" value="Carya cordiformis"/>
+</td>
+<td class="col-common"><label for="sp-carya-cordiformis">Bitternut Hickory</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Carya cordiformis</em></span></td>
+</tr>
+<tr data-common="shagbark hickory" data-scientific="carya ovata">
+<td class="cb-cell">
+<input aria-label="Shagbark Hickory — Carya ovata" id="sp-carya-ovata" name="species" type="checkbox" value="Carya ovata"/>
+</td>
+<td class="col-common"><label for="sp-carya-ovata">Shagbark Hickory</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Carya ovata</em></span></td>
+</tr>
+<tr data-common="american beech" data-scientific="fagus grandifolia">
+<td class="cb-cell">
+<input aria-label="American Beech — Fagus grandifolia" id="sp-fagus-grandifolia" name="species" type="checkbox" value="Fagus grandifolia"/>
+</td>
+<td class="col-common"><label for="sp-fagus-grandifolia">American Beech</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Fagus grandifolia</em></span></td>
+</tr>
+<tr data-common="white ash" data-scientific="fraxinus americana">
+<td class="cb-cell">
+<input aria-label="White Ash — Fraxinus americana" id="sp-fraxinus-americana" name="species" type="checkbox" value="Fraxinus americana"/>
+</td>
+<td class="col-common"><label for="sp-fraxinus-americana">White Ash</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Fraxinus americana</em></span></td>
+</tr>
+<tr data-common="black ash" data-scientific="fraxinus nigra">
+<td class="cb-cell">
+<input aria-label="Black Ash — Fraxinus nigra" id="sp-fraxinus-nigra" name="species" type="checkbox" value="Fraxinus nigra"/>
+</td>
+<td class="col-common"><label for="sp-fraxinus-nigra">Black Ash</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Fraxinus nigra</em></span></td>
+</tr>
+<tr data-common="green ash" data-scientific="fraxinus pennsylvanica">
+<td class="cb-cell">
+<input aria-label="Green Ash — Fraxinus pennsylvanica" id="sp-fraxinus-pennsylvanic" name="species" type="checkbox" value="Fraxinus pennsylvanica"/>
+</td>
+<td class="col-common"><label for="sp-fraxinus-pennsylvanic">Green Ash</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Fraxinus pennsylvanica</em></span></td>
+</tr>
+<tr data-common="black walnut" data-scientific="juglans nigra">
+<td class="cb-cell">
+<input aria-label="Black Walnut — Juglans nigra" id="sp-juglans-nigra" name="species" type="checkbox" value="Juglans nigra"/>
+</td>
+<td class="col-common"><label for="sp-juglans-nigra">Black Walnut</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Juglans nigra</em></span></td>
+</tr>
+<tr data-common="ironwood" data-scientific="ostrya virginiana">
+<td class="cb-cell">
+<input aria-label="Ironwood — Ostrya virginiana" id="sp-ostrya-virginiana" name="species" type="checkbox" value="Ostrya virginiana"/>
+</td>
+<td class="col-common"><label for="sp-ostrya-virginiana">Ironwood</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Ostrya virginiana</em></span></td>
+</tr>
+<tr data-common="jack pine" data-scientific="pinus banksiana">
+<td class="cb-cell">
+<input aria-label="Jack Pine — Pinus banksiana" id="sp-pinus-banksiana" name="species" type="checkbox" value="Pinus banksiana"/>
+</td>
+<td class="col-common"><label for="sp-pinus-banksiana">Jack Pine</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Pinus banksiana</em></span></td>
+</tr>
+<tr data-common="red pine" data-scientific="pinus resinosa">
+<td class="cb-cell">
+<input aria-label="Red Pine — Pinus resinosa" id="sp-pinus-resinosa" name="species" type="checkbox" value="Pinus resinosa"/>
+</td>
+<td class="col-common"><label for="sp-pinus-resinosa">Red Pine</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Pinus resinosa</em></span></td>
+</tr>
+<tr data-common="eastern white pine" data-scientific="pinus strobus">
+<td class="cb-cell">
+<input aria-label="Eastern White Pine — Pinus strobus" id="sp-pinus-strobus" name="species" type="checkbox" value="Pinus strobus"/>
+</td>
+<td class="col-common"><label for="sp-pinus-strobus">Eastern White Pine</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Pinus strobus</em></span></td>
+</tr>
+<tr data-common="bigtooth aspen" data-scientific="populus grandidentata">
+<td class="cb-cell">
+<input aria-label="Bigtooth Aspen — Populus grandidentata" id="sp-populus-grandidentata" name="species" type="checkbox" value="Populus grandidentata"/>
+</td>
+<td class="col-common"><label for="sp-populus-grandidentata">Bigtooth Aspen</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Populus grandidentata</em></span></td>
+</tr>
+<tr data-common="quaking aspen" data-scientific="populus tremuloides">
+<td class="cb-cell">
+<input aria-label="Quaking Aspen — Populus tremuloides" id="sp-populus-tremuloides" name="species" type="checkbox" value="Populus tremuloides"/>
+</td>
+<td class="col-common"><label for="sp-populus-tremuloides">Quaking Aspen</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Populus tremuloides</em></span></td>
+</tr>
+<tr data-common="black cherry" data-scientific="prunus serotina">
+<td class="cb-cell">
+<input aria-label="Black Cherry — Prunus serotina" id="sp-prunus-serotina" name="species" type="checkbox" value="Prunus serotina"/>
+</td>
+<td class="col-common"><label for="sp-prunus-serotina">Black Cherry</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Prunus serotina</em></span></td>
+</tr>
+<tr data-common="white oak" data-scientific="quercus alba">
+<td class="cb-cell">
+<input aria-label="White Oak — Quercus alba" id="sp-quercus-alba" name="species" type="checkbox" value="Quercus alba"/>
+</td>
+<td class="col-common"><label for="sp-quercus-alba">White Oak</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Quercus alba</em></span></td>
+</tr>
+<tr data-common="swamp white oak" data-scientific="quercus bicolor">
+<td class="cb-cell">
+<input aria-label="Swamp White Oak — Quercus bicolor" id="sp-quercus-bicolor" name="species" type="checkbox" value="Quercus bicolor"/>
+</td>
+<td class="col-common"><label for="sp-quercus-bicolor">Swamp White Oak</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Quercus bicolor</em></span></td>
+</tr>
+<tr data-common="northern pin oak" data-scientific="quercus ellipsoidalis">
+<td class="cb-cell">
+<input aria-label="Northern Pin Oak — Quercus ellipsoidalis" id="sp-quercus-ellipsoidalis" name="species" type="checkbox" value="Quercus ellipsoidalis"/>
+</td>
+<td class="col-common"><label for="sp-quercus-ellipsoidalis">Northern Pin Oak</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Quercus ellipsoidalis</em></span></td>
+</tr>
+<tr data-common="bur oak" data-scientific="quercus macrocarpa">
+<td class="cb-cell">
+<input aria-label="Bur Oak — Quercus macrocarpa" id="sp-quercus-macrocarpa" name="species" type="checkbox" value="Quercus macrocarpa"/>
+</td>
+<td class="col-common"><label for="sp-quercus-macrocarpa">Bur Oak</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Quercus macrocarpa</em></span></td>
+</tr>
+<tr data-common="northern red oak" data-scientific="quercus rubra">
+<td class="cb-cell">
+<input aria-label="Northern Red Oak — Quercus rubra" id="sp-quercus-rubra" name="species" type="checkbox" value="Quercus rubra"/>
+</td>
+<td class="col-common"><label for="sp-quercus-rubra">Northern Red Oak</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Quercus rubra</em></span></td>
+</tr>
+<tr data-common="black oak" data-scientific="quercus velutina">
+<td class="cb-cell">
+<input aria-label="Black Oak — Quercus velutina" id="sp-quercus-velutina" name="species" type="checkbox" value="Quercus velutina"/>
+</td>
+<td class="col-common"><label for="sp-quercus-velutina">Black Oak</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Quercus velutina</em></span></td>
+</tr>
+<tr data-common="basswood" data-scientific="tilia americana">
+<td class="cb-cell">
+<input aria-label="Basswood — Tilia americana" id="sp-tilia-americana" name="species" type="checkbox" value="Tilia americana"/>
+</td>
+<td class="col-common"><label for="sp-tilia-americana">Basswood</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Tilia americana</em></span></td>
+</tr>
+<tr data-common="eastern hemlock" data-scientific="tsuga canadensis">
+<td class="cb-cell">
+<input aria-label="Eastern Hemlock — Tsuga canadensis" id="sp-tsuga-canadensis" name="species" type="checkbox" value="Tsuga canadensis"/>
+</td>
+<td class="col-common"><label for="sp-tsuga-canadensis">Eastern Hemlock</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Tsuga canadensis</em></span></td>
+</tr>
+<tr data-common="american elm" data-scientific="ulmus americana">
+<td class="cb-cell">
+<input aria-label="American Elm — Ulmus americana" id="sp-ulmus-americana" name="species" type="checkbox" value="Ulmus americana"/>
+</td>
+<td class="col-common"><label for="sp-ulmus-americana">American Elm</label></td>
+<td class="col-scientific"><span class="sci-name"><em>Ulmus americana</em></span></td>
+</tr></tbody>
+</table>
+</div>
+<div class="add-custom-wrap"><button type="button" class="btn btn-secondary add-custom-btn" data-section="trees">+ Add Custom Species</button></div>
+</details>
+<div class="actions">
+<button class="btn btn-primary" id="btn-download-pdf" type="button">
+<svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+        ⬇ Download PDF
+      </button>
+<button class="btn btn-secondary" id="btn-print" type="button">
+<svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect height="8" width="12" x="6" y="14"></rect></svg>
+        🖨 Print
+      </button>
+<label class="compact-print-toggle" for="toggle-compact-print">
+<input checked="" id="toggle-compact-print" type="checkbox"/>
+<span>Compact Print (Checked Species Only)</span>
+</label>
+<button class="btn btn-primary" id="btn-save-survey" type="button">
+            Save Survey
+          </button>
+          <button class="btn btn-secondary" id="btn-view-drafts" type="button">
+            View Saved Surveys<span id="drafts-badge" hidden></span>
+          </button>
+          <button class="btn btn-secondary" id="btn-export" type="button">
+<svg fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+        Export CSV
+      </button>
+<button class="btn btn-secondary is-hidden" id="btn-install" type="button">
+<svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M12 2v13"></path><path d="m5 9 7 7 7-7"></path><path d="M5 20h14"></path></svg>
+        Install App
+      </button>
+<button class="btn btn-secondary" id="btn-clear" type="button">
+<svg fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M3 6h18"></path><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"></path></svg>
+        Clear All
+      </button>
+</div>
+
+<section id="ht-panel" aria-labelledby="ht-heading">
+  <h2 id="ht-heading">🌲 Habitat Type Identifier <small id="ht-guide-cite" class="ht-guide-cite">Kotar et al. 2002 — Northern Wisconsin</small></h2>
+
+  <div id="ht-controls">
+    <div id="ht-province-wrap">
+      <label for="ht-province-select">🗺️ Region group:</label>
+      <select id="ht-province-select">
+        <option value="north">Northern Wisconsin (Kotar et al. 2002)</option>
+        <option value="south">Central &amp; Southern Wisconsin (Kotar &amp; Burger 1996)</option>
+      </select>
+    </div>
+    <div id="ht-region-wrap">
+      <label for="ht-region-select">📍 Region:</label>
+      <select id="ht-region-select"></select>
+    </div>
+    <button id="ht-names-toggle" type="button" aria-pressed="false">Names: Common</button>
+    <button id="ht-identify-btn" type="button">🔍 Identify Habitat Type</button>
+  </div>
+
+  <div id="ht-region-info"></div>
+  <div id="ht-checked-count">Check species above, then click Identify.</div>
+
+  <div id="ht-results" class="is-hidden">
+    <div id="ht-msg"></div>
+    <div id="ht-confidence" class="is-hidden"></div>
+    <div id="ht-tiebreaker" class="is-hidden"></div>
+    <table id="ht-table">
+      <thead><tr>
+        <th scope="col">#</th><th scope="col">Habitat Type</th><th scope="col">Group</th><th scope="col">Regions</th><th scope="col">Match Score</th><th scope="col">Key Associated Species</th>
+      </tr></thead>
+      <tbody id="ht-tbody"></tbody>
+    </table>
+  </div>
+</section>
+
+<dialog id="drafts-modal" aria-labelledby="drafts-modal-title">
+  <div class="drafts-modal-box">
+    <div class="drafts-modal-header">
+      <h2 id="drafts-modal-title" class="drafts-modal-title">Saved Surveys</h2>
+      <div class="drafts-modal-header-actions">
+        <button id="btn-delete-all-drafts" type="button" class="draft-btn draft-btn-delete is-hidden">🗑 Delete All Saved Surveys</button>
+        <button id="drafts-modal-close" type="button" class="drafts-modal-close" aria-label="Close saved surveys">✕ Close</button>
+      </div>
+    </div>
+    <div class="drafts-modal-toolbar">
+      <button id="btn-export-all-csv" type="button" class="draft-btn draft-btn-print is-hidden">⬇ Export All (CSV)</button>
+      <button id="btn-backup-json" type="button" class="draft-btn draft-btn-print">💾 Backup (.json)</button>
+      <button id="btn-restore-json" type="button" class="draft-btn draft-btn-print">📂 Restore (.json)</button>
+      <input id="restore-drafts-file" type="file" accept=".json,application/json" class="is-hidden" aria-label="Restore saved surveys JSON file"/>
+    </div>
+    <div id="drafts-list" class="drafts-list"></div>
+    <p id="drafts-empty" class="drafts-empty is-hidden">No saved surveys yet. Fill out the form and click <strong>Save Survey</strong>.</p>
+  </div>
+</dialog>
+
+<dialog id="save-confirm-modal" aria-labelledby="save-confirm-title">
+  <div class="drafts-modal-box">
+    <div class="drafts-modal-header">
+      <h2 id="save-confirm-title" class="drafts-modal-title">Duplicate Survey Found</h2>
+    </div>
+    <p id="save-confirm-msg" class="save-confirm-msg"></p>
+    <div class="save-confirm-actions">
+      <button id="btn-save-update" type="button" class="btn btn-primary">Update Existing</button>
+      <button id="btn-save-copy" type="button" class="btn btn-secondary">Save as New Copy</button>
+      <button id="btn-save-cancel" type="button" class="btn btn-secondary">Cancel</button>
+    </div>
+  </div>
+</dialog>
+</main>
+
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
